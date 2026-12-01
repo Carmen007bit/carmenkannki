@@ -2,6 +2,9 @@
 
 Arbeitsrepo für Social-Media-Inhalte. Die Zentrale ist der Notion-Hub, siehe `CLAUDE.md`.
 
+- `karussells/`: Folien-Renderer und alle Karussells
+- `recherche/`: Apify-Werkzeug für Trend-Recherche auf TikTok und Instagram (Anleitung in `recherche/README.md`, braucht einen Apify-Token)
+
 ## Karussells bauen
 
 ```bash

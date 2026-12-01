@@ -5,3 +5,8 @@ __pycache__/
 .DS_Store
 .env
 .mcp.json
+recherche/.env
+recherche/.mcp.json
+recherche/output/*.csv
+recherche/output/*.json
+.venv/
