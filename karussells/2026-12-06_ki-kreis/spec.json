@@ -1,0 +1,96 @@
+{
+  "serie": "Chaos-Labor · Laborprotokoll",
+  "linienStart": {
+    "x": 96,
+    "y": 1010
+  },
+  "linienEnde": {
+    "x1": 200,
+    "x2": 700,
+    "y": 1150
+  },
+  "folien": [
+    {
+      "type": "titel",
+      "claim": "Die KI dreht sich im *Kreis*. Daran erkennst du's.",
+      "sub": "Und so kommst du wieder raus.",
+      "pose": "haende-ueber-kopf",
+      "figSize": 240
+    },
+    {
+      "type": "text",
+      "kicker": "Zeichen 1",
+      "h": "Sie *entschuldigt* sich ständig.",
+      "body": [
+        "„Du hast recht, hier ist die korrigierte Version.“ Und die ist wieder falsch."
+      ]
+    },
+    {
+      "type": "text",
+      "kicker": "Zeichen 2",
+      "h": "Der alte Fehler ist *wieder* da.",
+      "body": [
+        "Du korrigierst A, sie macht B kaputt. Du korrigierst B, A ist zurück."
+      ],
+      "pose": "denkt",
+      "figSize": 220
+    },
+    {
+      "type": "text",
+      "kicker": "Zeichen 3",
+      "h": "Die Antworten werden *länger*, nicht besser.",
+      "body": [
+        "Mehr Text, mehr Erklärungen, aber das eigentliche Problem bleibt."
+      ]
+    },
+    {
+      "type": "text",
+      "kicker": "Der Ausweg",
+      "h": "Neuer Chat mit *Zusammenfassung*.",
+      "body": [
+        "Lass dir sagen: „Fasse zusammen, was wir bisher wissen und was nicht funktioniert.“ Das kopierst du in einen neuen Chat."
+      ],
+      "pose": "zeigt",
+      "figSize": 220
+    },
+    {
+      "type": "text",
+      "kicker": "Noch besser",
+      "h": "Frag, was ihr *fehlt*.",
+      "body": [
+        "„Welche Information brauchst du, um das richtig zu lösen?“ Oft fehlt nur ein Beispiel."
+      ]
+    },
+    {
+      "type": "spickzettel",
+      "h": "Raus aus der *Schleife*",
+      "spalten": [
+        {
+          "titel": "Erkennen",
+          "punkte": [
+            "Ständige Entschuldigungen",
+            "Alte Fehler kommen zurück",
+            "Länger statt besser"
+          ]
+        },
+        {
+          "titel": "Lösen",
+          "punkte": [
+            "Zusammenfassen lassen",
+            "Neuer Chat",
+            "Beispiel geben",
+            "Fragen, was fehlt"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "abschluss",
+      "h": "Kein Kreis mehr.",
+      "ergebnis": "Ein neuer Chat spart dir oft eine halbe Stunde Frust.",
+      "cta": "Schick das an die Person, die gerade *zum zehnten Mal* „Nein, das stimmt nicht“ tippt.",
+      "pose": "daumen-hoch",
+      "figSize": 200
+    }
+  ]
+}

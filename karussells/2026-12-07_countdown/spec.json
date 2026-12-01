@@ -1,0 +1,18 @@
+{
+  "serie": "KI-Countdown · ein Prompt pro Tag",
+  "folien": [
+    {
+      "type": "countdown",
+      "zahl": "17",
+      "h": "Der *Wunschzettel*-Retter.",
+      "prompt": "Mein Kind wünscht sich [Wunsch]. Welche günstigeren Alternativen machen genauso viel Spaß? Gib mir 5 Ideen unter [Betrag] €.",
+      "fuss": "Platzhalter in [Klammern] ersetzen. *Speicher dir das* für später.",
+      "bild": "assets/carmen-comic.png",
+      "bildBreite": 430
+    }
+  ],
+  "linie": [
+    1240,
+    1240
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "serie": "Ohne Filter · Klartext",
+  "linienStart": {
+    "x": 96,
+    "y": 1010
+  },
+  "linienEnde": {
+    "x1": 200,
+    "x2": 700,
+    "y": 1150
+  },
+  "folien": [
+    {
+      "type": "titel",
+      "claim": "Nein, KI macht nicht alles. Dein *Fachwissen* wird wichtiger.",
+      "sub": "Klartext zu einer Angst, die gerade viele haben.",
+      "pose": "denkt",
+      "figSize": 240
+    },
+    {
+      "type": "text",
+      "kicker": "Die Angst",
+      "h": "„Bald macht das eh die KI.“",
+      "body": [
+        "Viele glauben, KI-Kenntnisse werden Pflicht. Und fragen sich, was ihr eigenes Können dann noch wert ist."
+      ]
+    },
+    {
+      "type": "text",
+      "kicker": "Mein Klartext",
+      "h": "KI weiß viel. Sie weiß *nicht*, was stimmt.",
+      "body": [
+        "Sie schreibt in Sekunden etwas, das richtig klingt. Ob es richtig ist, erkennt nur jemand, der sich auskennt.",
+        "Das bist du."
+      ],
+      "pose": "zeigt",
+      "figSize": 220
+    },
+    {
+      "type": "text",
+      "kicker": "Was das heißt",
+      "h": "Wer sich auskennt, holt *mehr* raus.",
+      "body": [
+        "Bessere Fragen, schnellere Kontrolle, klarere Entscheidungen. KI macht gute Leute schneller, nicht überflüssig."
+      ]
+    },
+    {
+      "type": "abschluss",
+      "h": "Dein Wissen ist\nder Filter.",
+      "ergebnis": "KI liefert den Entwurf. Du entscheidest, was taugt.",
+      "cta": "Und du: Wo hat dein Fachwissen die KI schon mal *korrigiert*? Schreib's in die Kommentare.",
+      "pose": "daumen-hoch",
+      "figSize": 200
+    }
+  ],
+  "invers": true
+}

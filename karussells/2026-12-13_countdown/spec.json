@@ -1,0 +1,18 @@
+{
+  "serie": "KI-Countdown · ein Prompt pro Tag",
+  "folien": [
+    {
+      "type": "countdown",
+      "zahl": "11",
+      "h": "Gelassen am *Familien*-Tisch.",
+      "prompt": "An Weihnachten kommt bestimmt wieder [Thema] auf. Gib mir drei freundliche Sätze, mit denen ich das Gespräch ruhig umlenke.",
+      "fuss": "Platzhalter in [Klammern] ersetzen. *Speicher dir das* für später.",
+      "bild": "assets/carmen-comic.png",
+      "bildBreite": 430
+    }
+  ],
+  "linie": [
+    1240,
+    1240
+  ]
+}

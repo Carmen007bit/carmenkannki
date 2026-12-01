@@ -1,0 +1,98 @@
+{
+  "serie": "Guter Rat ist blond · Klingt blond. Ist klug.",
+  "linienStart": {
+    "x": 96,
+    "y": 1010
+  },
+  "linienEnde": {
+    "x1": 200,
+    "x2": 700,
+    "y": 1150
+  },
+  "folien": [
+    {
+      "type": "titel",
+      "claim": "8 Gäste, ein Vegetarier, eine *Allergie*. Und du kochst.",
+      "sub": "So plant die KI dein Weihnachtsessen.",
+      "pose": "haende-ueber-kopf",
+      "figSize": 240
+    },
+    {
+      "type": "text",
+      "kicker": "Schritt 1",
+      "h": "Erst die *Fakten*.",
+      "body": [
+        "„Weihnachtsessen am 25.12. für 8 Personen. Eine isst vegetarisch, einer hat eine Nussallergie. Ich habe einen Backofen und zwei Stunden Zeit am Tag selbst.“"
+      ]
+    },
+    {
+      "type": "text",
+      "kicker": "Schritt 2",
+      "h": "Das *Menü*.",
+      "body": [
+        "„Schlag mir drei Menüs vor, bei denen alle dasselbe essen können, mit einer vegetarischen Hauptspeise, die keiner als Ersatz empfindet.“"
+      ],
+      "pose": "zeigt",
+      "figSize": 220
+    },
+    {
+      "type": "text",
+      "kicker": "Schritt 3",
+      "h": "Die *Einkaufsliste*.",
+      "body": [
+        "„Mach mir eine Einkaufsliste, sortiert nach Supermarkt-Bereichen, und markier, was ich schon am 23. kaufen kann.“"
+      ]
+    },
+    {
+      "type": "text",
+      "kicker": "Schritt 4",
+      "h": "Der *Zeitplan*.",
+      "body": [
+        "„Rechne vom Essen um 18 Uhr rückwärts: Was mache ich wann? Was kann ich am Vortag vorbereiten?“"
+      ]
+    },
+    {
+      "type": "text",
+      "kicker": "Wichtig",
+      "h": "Die Allergie prüfst *du*.",
+      "body": [
+        "KI kann Zutaten übersehen. Lies jede Zutatenliste selbst und frag im Zweifel nach. Das gibst du nicht ab."
+      ],
+      "pose": "denkt",
+      "figSize": 220
+    },
+    {
+      "type": "spickzettel",
+      "h": "Dein *Festtags-Plan*",
+      "spalten": [
+        {
+          "titel": "Prompts",
+          "punkte": [
+            "1 · Fakten nennen",
+            "2 · Drei Menüs",
+            "3 · Einkaufsliste nach Bereichen",
+            "4 · Zeitplan rückwärts"
+          ]
+        },
+        {
+          "titel": "Immer dazu",
+          "punkte": [
+            "Anzahl Gäste",
+            "Ernährung und Allergien",
+            "Geräte und Zeit",
+            "Was schon da ist"
+          ]
+        }
+      ],
+      "fuss": "Allergien immer selbst gegenprüfen."
+    },
+    {
+      "type": "abschluss",
+      "h": "Ein Menü.\nKein Chaos.",
+      "ergebnis": "Vom leeren Kopf zum fertigen Plan in zehn Minuten.",
+      "cta": "*Speicher dir das* und schick es an die Person, die dieses Jahr Gastgeberin ist.",
+      "pose": "daumen-hoch",
+      "figSize": 200
+    }
+  ]
+}

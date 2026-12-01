@@ -1,0 +1,122 @@
+{
+  "serie": "Guter Rat ist blond · Klingt blond. Ist klug.",
+  "linienStart": {
+    "x": 96,
+    "y": 1010
+  },
+  "linie": [
+    1010,
+    1235,
+    1215,
+    1240,
+    1210,
+    1240,
+    1215,
+    1240,
+    1220,
+    1220
+  ],
+  "linienEnde": {
+    "x1": 200,
+    "x2": 700,
+    "y": 1150
+  },
+  "folien": [
+    {
+      "type": "titel",
+      "claim": "Darf ich ChatGPT eigentlich *Kundendaten* geben?",
+      "sub": "Klingt naiv. Ist die wichtigste Frage im Büro.",
+      "pose": "denkt",
+      "figSize": 240
+    },
+    {
+      "type": "text",
+      "kicker": "Kennst du das?",
+      "h": "Schnell eine Antwort an den Kunden.",
+      "body": [
+        "Du kopierst den ganzen Verlauf rein. Name, Adresse, Kundennummer. Zehn Sekunden später steht die Mail.",
+        "Und dann: *Moment. Durfte ich das?*"
+      ],
+      "pose": "haende-ueber-kopf",
+      "figSize": 220
+    },
+    {
+      "type": "text",
+      "kicker": "Die kurze Antwort",
+      "h": "In dein privates Konto: in der Regel *nein*.",
+      "body": [
+        "Kundendaten sind personenbezogene Daten. Für die gilt die DSGVO, auch im Chatfenster."
+      ]
+    },
+    {
+      "type": "text",
+      "kicker": "Warum",
+      "h": "Personenbezogen ist *mehr*, als du denkst.",
+      "body": [
+        "Name, Mail, Telefonnummer, Kundennummer. Auch eine Beschreibung, bei der jeder weiß, wer gemeint ist.",
+        "Dafür braucht deine Firma eine Rechtsgrundlage und einen Vertrag mit dem KI-Anbieter."
+      ]
+    },
+    {
+      "type": "text",
+      "kicker": "Was geht",
+      "h": "Der *Firmenzugang* mit Freigabe.",
+      "body": [
+        "Viele Firmen haben KI-Zugänge mit Vertrag, zum Beispiel ChatGPT Business. Was dort rein darf, legt dein Arbeitgeber fest.",
+        "Frag nach, bevor du loslegst. Nicht hinterher."
+      ],
+      "pose": "zeigt",
+      "figSize": 220
+    },
+    {
+      "type": "text",
+      "kicker": "Der Trick",
+      "h": "Platzhalter statt *Personen*.",
+      "body": [
+        "Ersetze Namen und Nummern durch [KUNDIN], [DATUM], [NR].",
+        "Die KI braucht den Inhalt, nicht die Person."
+      ]
+    },
+    {
+      "type": "vorher-nachher",
+      "kicker": "Der Beweis",
+      "h": "Gleiche Mail. *Null* echte Daten.",
+      "vorher": "Petra Krause, Lindenweg 4, Kd.-Nr. 48213, hat am 28.11. die Lieferung 7731 reklamiert …",
+      "nachher": "*[KUNDIN]* hat am *[DATUM]* die Lieferung *[NR]* reklamiert …",
+      "ergebnis": "Antwort-Mail fertig. Die echten Daten setzt du erst ganz am Ende selbst ein."
+    },
+    {
+      "type": "spickzettel",
+      "h": "Was darf *rein*?",
+      "spalten": [
+        {
+          "titel": "Darf rein",
+          "punkte": [
+            "Textentwürfe ohne Namen",
+            "Fälle mit Platzhaltern",
+            "Öffentliche Infos",
+            "Deine eigenen Notizen"
+          ]
+        },
+        {
+          "titel": "Bleibt draußen",
+          "punkte": [
+            "Namen, Adressen, Kontakte",
+            "Kunden- und Vertragsnummern",
+            "Gesundheits- und Finanzdaten",
+            "Passwörter"
+          ]
+        }
+      ],
+      "fuss": "Im Zweifel: kurz beim Datenschutz in deiner Firma nachfragen."
+    },
+    {
+      "type": "abschluss",
+      "h": "Blonde Frage.\nKluge Antwort.",
+      "ergebnis": "Gleiche Zeitersparnis, null Datenschutz-Ärger.",
+      "cta": "*Speicher dir das* für später und schick es deiner Kollegin, die jeden Tag Kundenmails schreibt.",
+      "pose": "daumen-hoch",
+      "figSize": 200
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "serie": "Hype oder Horror? · Das Urteil",
+  "linienStart": {
+    "x": 96,
+    "y": 1010
+  },
+  "linie": [
+    1010,
+    1235,
+    1215,
+    1240,
+    1210,
+    1240,
+    1215,
+    1240,
+    1220,
+    1220
+  ],
+  "linienEnde": {
+    "x1": 200,
+    "x2": 700,
+    "y": 1150
+  },
+  "folien": [
+    {
+      "type": "titel",
+      "claim": "Der Shop sieht *echt* aus.\nIst er aber nicht.",
+      "sub": "5 Checks, bevor du am Cyber Monday auf „Kaufen“ drückst.",
+      "pose": "lupe",
+      "figSize": 260
+    },
+    {
+      "type": "text",
+      "kicker": "Kennst du das?",
+      "h": "Perfekte Fotos.\nFehlerfreie Texte.\n4,8 Sterne.",
+      "body": [
+        "Und 60 % Rabatt auf genau das, was du gerade suchst.",
+        "Früher hat man Fakeshops am schlechten Deutsch erkannt. Das schreibt jetzt die *KI*."
+      ],
+      "pose": "haende-ueber-kopf",
+      "figSize": 220
+    },
+    {
+      "type": "text",
+      "kicker": "Check 1",
+      "h": "Schau ins *Impressum*.",
+      "body": [
+        "Echte Adresse, Handelsregister, Telefonnummer.",
+        "Fehlt das, oder gibt es nur ein Kontaktformular: Finger weg."
+      ],
+      "pose": "zeigt",
+      "figSize": 220
+    },
+    {
+      "type": "text",
+      "kicker": "Check 2",
+      "h": "Lies die Bewertungen *anders*.",
+      "body": [
+        "Viele Fünf-Sterne-Texte vom selben Tag, alle gleich begeistert? Typisch für KI-Bewertungen.",
+        "Such den Shopnamen plus „Erfahrungen“ außerhalb der Seite."
+      ]
+    },
+    {
+      "type": "text",
+      "kicker": "Check 3",
+      "h": "Achte auf die *Bezahlung*.",
+      "body": [
+        "Vorne stehen PayPal und Kreditkarte. Im Warenkorb geht plötzlich nur noch Vorkasse?",
+        "Das ist das deutlichste Warnsignal von allen."
+      ],
+      "pose": "denkt",
+      "figSize": 220
+    },
+    {
+      "type": "text",
+      "kicker": "Check 4",
+      "h": "Lies die *Adresse* oben im Browser.",
+      "body": [
+        "Seltsame Endung, Zahlen im Namen, ein bekannter Markenname mit Zusatz.",
+        "Klingt die Adresse komisch, ist der Shop es meistens auch."
+      ]
+    },
+    {
+      "type": "text",
+      "kicker": "Check 5",
+      "h": "Frag den *Fakeshop-Finder*.",
+      "body": [
+        "Die Verbraucherzentrale hat ein kostenloses Prüf-Tool. Link vom Shop reinkopieren, Ergebnis kommt in Sekunden.",
+        "Zwei Minuten, die dir im Zweifel hundert Euro sparen."
+      ],
+      "pose": "zeigt",
+      "figSize": 220
+    },
+    {
+      "type": "spickzettel",
+      "h": "Urteil: *Horror*.\nAber einer, den du erkennst.",
+      "skala": 86,
+      "spalten": [
+        {
+          "titel": "Prüfen",
+          "punkte": [
+            "Impressum vollständig?",
+            "Bewertungen außerhalb der Seite",
+            "Zahlarten bis zum Schluss",
+            "Adresse oben im Browser",
+            "Fakeshop-Finder"
+          ]
+        },
+        {
+          "titel": "Finger weg",
+          "punkte": [
+            "Nur Vorkasse",
+            "Kein Impressum",
+            "Rabatt zu gut, um wahr zu sein",
+            "Druck: „Nur noch 2 Stück“"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "abschluss",
+      "h": "Fünf Checks.\nZwei Minuten.",
+      "ergebnis": "Und dein Geld bleibt da, wo es hingehört.",
+      "cta": "Schick das an die Person, die heute noch *drei Pakete* bestellt.",
+      "pose": "daumen-hoch",
+      "figSize": 200
+    }
+  ]
+}

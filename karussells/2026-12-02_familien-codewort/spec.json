@@ -1,0 +1,94 @@
+{
+  "serie": "Hype oder Horror? · Das Urteil",
+  "linienStart": {
+    "x": 96,
+    "y": 1010
+  },
+  "linienEnde": {
+    "x1": 200,
+    "x2": 700,
+    "y": 1150
+  },
+  "folien": [
+    {
+      "type": "titel",
+      "claim": "Vorsicht: Das klang wie deine *Schwester*. War sie aber nicht.",
+      "sub": "Wie KI-Stimmen am Telefon betrügen und was dich schützt.",
+      "pose": "lupe",
+      "figSize": 240
+    },
+    {
+      "type": "text",
+      "kicker": "So läuft's",
+      "h": "Ein Anruf. Eine *vertraute* Stimme. Ein Notfall.",
+      "body": [
+        "Unfall, Polizei, Kaution. Bitte schnell Geld überweisen.",
+        "Die Stimme haben Betrüger mit KI nachgebaut. Oft reichen dafür kurze Sprachaufnahmen aus dem Netz."
+      ],
+      "pose": "haende-ueber-kopf",
+      "figSize": 220
+    },
+    {
+      "type": "text",
+      "kicker": "Schutz 1",
+      "h": "Vereinbart ein *Familien-Codewort*.",
+      "body": [
+        "Ein Wort, das nur ihr kennt und nirgends online steht.",
+        "Wer anruft und Geld will, muss es nennen."
+      ]
+    },
+    {
+      "type": "text",
+      "kicker": "Schutz 2",
+      "h": "*Auflegen* und zurückrufen.",
+      "body": [
+        "Unter der Nummer, die du gespeichert hast. Nicht unter der, die gerade angerufen hat.",
+        "Echte Angehörige verstehen das."
+      ],
+      "pose": "zeigt",
+      "figSize": 220
+    },
+    {
+      "type": "text",
+      "kicker": "Schutz 3",
+      "h": "Druck ist das *Warnsignal*.",
+      "body": [
+        "„Sofort“, „sag keinem was“, „nur heute“: So reden Betrüger, keine Familie.",
+        "Stell eine Frage, die nur die echte Person beantworten kann."
+      ]
+    },
+    {
+      "type": "spickzettel",
+      "h": "Urteil: *Horror*.\nAber du bist vorbereitet.",
+      "spalten": [
+        {
+          "titel": "Heute erledigen",
+          "punkte": [
+            "Codewort festlegen",
+            "Eltern und Großeltern einweihen",
+            "Wichtige Nummern speichern"
+          ]
+        },
+        {
+          "titel": "Im Ernstfall",
+          "punkte": [
+            "Auflegen",
+            "Selbst zurückrufen",
+            "Codewort abfragen",
+            "Nie unter Druck zahlen"
+          ]
+        }
+      ],
+      "fuss": "Im Zweifel: Polizei unter 110 anrufen.",
+      "skala": 88
+    },
+    {
+      "type": "abschluss",
+      "h": "Ein Wort.\nKein Schaden.",
+      "ergebnis": "Das Codewort kostet dich fünf Minuten am Küchentisch.",
+      "cta": "Schick das deiner *Familie* und legt heute noch euer Codewort fest.",
+      "pose": "daumen-hoch",
+      "figSize": 200
+    }
+  ]
+}

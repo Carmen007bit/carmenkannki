@@ -1,0 +1,100 @@
+{
+  "serie": "Guter Rat ist blond · Klingt blond. Ist klug.",
+  "linienStart": {
+    "x": 96,
+    "y": 1010
+  },
+  "linienEnde": {
+    "x1": 200,
+    "x2": 700,
+    "y": 1150
+  },
+  "folien": [
+    {
+      "type": "titel",
+      "claim": "Warum sagt ChatGPT eigentlich immer *Ja*?",
+      "sub": "Und wie du eine ehrliche Antwort bekommst.",
+      "pose": "denkt",
+      "figSize": 240
+    },
+    {
+      "type": "text",
+      "kicker": "Kennst du das?",
+      "h": "„Super Idee!“ Bei *jeder* Idee.",
+      "body": [
+        "Du fragst, ob dein Angebot gut ist. ChatGPT findet es toll. Deine Kundin nicht.",
+        "KI-Chats neigen dazu, dir zuzustimmen. Nett, aber nutzlos."
+      ],
+      "pose": "haende-ueber-kopf",
+      "figSize": 220
+    },
+    {
+      "type": "text",
+      "kicker": "Schritt 1",
+      "h": "Sag es *einmal* für immer.",
+      "body": [
+        "In den Einstellungen gibt es ein Feld für eigene Anweisungen. Dort eintragen:",
+        "„Sei ehrlich und kritisch. Widersprich mir, wenn ich falsch liege. Sag, wenn du etwas nicht weißt.“"
+      ]
+    },
+    {
+      "type": "text",
+      "kicker": "Schritt 2",
+      "h": "Erst die *Schwächen*.",
+      "body": [
+        "Im Chat: „Nenn mir drei Schwächen, bevor du etwas Gutes sagst.“",
+        "So muss die KI suchen statt loben."
+      ],
+      "pose": "zeigt",
+      "figSize": 220
+    },
+    {
+      "type": "text",
+      "kicker": "Schritt 3",
+      "h": "Hol dir den *Skeptiker*.",
+      "body": [
+        "„Welche Fragen würde eine skeptische Kundin stellen?“",
+        "Die Antworten zeigen dir, wo dein Text noch wackelt."
+      ]
+    },
+    {
+      "type": "vorher-nachher",
+      "kicker": "Der Beweis",
+      "h": "Gleiche Frage. *Ehrliche* Antwort.",
+      "vorher": "Ist mein Angebot gut?",
+      "nachher": "*Nenn mir drei Schwächen* meines Angebots, bevor du etwas Gutes sagst. *Sei ehrlich.*",
+      "ergebnis": "Statt Applaus bekommst du drei Punkte, die du vor dem Abschicken verbessern kannst."
+    },
+    {
+      "type": "spickzettel",
+      "h": "Der *Ehrlich-Spickzettel*",
+      "spalten": [
+        {
+          "titel": "Einmal einstellen",
+          "punkte": [
+            "„Sei ehrlich und kritisch.“",
+            "„Widersprich mir.“",
+            "„Sag, wenn du es nicht weißt.“"
+          ]
+        },
+        {
+          "titel": "Im Chat fragen",
+          "punkte": [
+            "„Drei Schwächen zuerst.“",
+            "„Was würde ein Skeptiker fragen?“",
+            "„Wie sicher bist du?“"
+          ]
+        }
+      ],
+      "fuss": "Wo die Einstellung liegt, ändert sich manchmal. Such nach „Personalisierung“."
+    },
+    {
+      "type": "abschluss",
+      "h": "Weniger Applaus.\nMehr Klarheit.",
+      "ergebnis": "Eine ehrliche KI spart dir die peinliche Rückfrage.",
+      "cta": "*Speicher dir das* und probier es heute bei deinem nächsten Text aus.",
+      "pose": "daumen-hoch",
+      "figSize": 200
+    }
+  ]
+}

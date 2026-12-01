@@ -1,0 +1,56 @@
+{
+  "serie": "Ohne Filter · Klartext",
+  "linienStart": {
+    "x": 96,
+    "y": 1010
+  },
+  "linienEnde": {
+    "x1": 200,
+    "x2": 700,
+    "y": 1150
+  },
+  "folien": [
+    {
+      "type": "titel",
+      "claim": "Tech-Bros erklären dir KI. Ich erklär dir, was sie *weglassen*.",
+      "sub": "Klartext. Mit Respekt, aber ohne Filter.",
+      "pose": "denkt",
+      "figSize": 240
+    },
+    {
+      "type": "text",
+      "kicker": "Was fehlt 1",
+      "h": "Die Zeit fürs *Prüfen*.",
+      "body": [
+        "„Fertig in 30 Sekunden.“ Klar. Plus die zehn Minuten, in denen du checkst, ob es stimmt. Die zeigt keiner."
+      ]
+    },
+    {
+      "type": "text",
+      "kicker": "Was fehlt 2",
+      "h": "Wer *ohne* Englisch und Technik startet.",
+      "body": [
+        "Viele Tutorials setzen voraus, dass du schon alles kannst. Die meisten Menschen fangen aber bei null an. Und das ist völlig okay."
+      ],
+      "pose": "zeigt",
+      "figSize": 220
+    },
+    {
+      "type": "text",
+      "kicker": "Was fehlt 3",
+      "h": "Was *schiefgeht*.",
+      "body": [
+        "Gezeigt wird das perfekte Ergebnis. Nicht die fünf Versuche davor. Das macht anderen ein schlechtes Gefühl, wenn's bei ihnen nicht sofort klappt."
+      ]
+    },
+    {
+      "type": "abschluss",
+      "h": "Hier gibt's\nbeides.",
+      "ergebnis": "Was funktioniert. Und was schiefgeht.",
+      "cta": "Was fehlt dir in KI-Erklärungen am meisten? *Schreib's in die Kommentare.*",
+      "pose": "daumen-hoch",
+      "figSize": 200
+    }
+  ],
+  "invers": true
+}

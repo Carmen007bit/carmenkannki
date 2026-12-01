@@ -1,0 +1,96 @@
+{
+  "serie": "Guter Rat ist blond · Klingt blond. Ist klug.",
+  "linienStart": {
+    "x": 96,
+    "y": 1010
+  },
+  "linienEnde": {
+    "x1": 200,
+    "x2": 700,
+    "y": 1150
+  },
+  "folien": [
+    {
+      "type": "titel",
+      "claim": "So lernt dein Kind mit ChatGPT, statt *abzuschreiben*.",
+      "sub": "Drei Einstellungen für Eltern, die keine Lust auf Verbote haben.",
+      "pose": "denkt",
+      "figSize": 240
+    },
+    {
+      "type": "text",
+      "kicker": "Kennst du das?",
+      "h": "Hausaufgaben in *drei* Minuten fertig.",
+      "body": [
+        "Verdächtig schnell. Und am nächsten Tag weiß dein Kind nichts mehr davon."
+      ],
+      "pose": "haende-ueber-kopf",
+      "figSize": 220
+    },
+    {
+      "type": "text",
+      "kicker": "Schritt 1",
+      "h": "Keine Lösung, sondern *Fragen*.",
+      "body": [
+        "Prompt: „Gib mir nicht die Lösung. Stell mir Fragen, bis ich selbst draufkomme.“"
+      ]
+    },
+    {
+      "type": "text",
+      "kicker": "Schritt 2",
+      "h": "Erklären *lassen*.",
+      "body": [
+        "„Ich erkläre dir jetzt, wie Photosynthese funktioniert. Sag mir, was fehlt oder falsch ist.“",
+        "Wer erklärt, lernt doppelt."
+      ],
+      "pose": "zeigt",
+      "figSize": 220
+    },
+    {
+      "type": "text",
+      "kicker": "Schritt 3",
+      "h": "Der *Spickzettel* zum Schluss.",
+      "body": [
+        "„Mach mir aus dem Thema einen Spickzettel mit den fünf wichtigsten Punkten und drei Quizfragen.“"
+      ]
+    },
+    {
+      "type": "vorher-nachher",
+      "kicker": "Der Beweis",
+      "h": "Gleiche Aufgabe. *Echtes* Lernen.",
+      "vorher": "Löse Aufgabe 3: 3x + 5 = 20",
+      "nachher": "*Gib mir nicht die Lösung.* Stell mir Fragen, bis ich Aufgabe 3 selbst löse: 3x + 5 = 20",
+      "ergebnis": "Gleiche Zeit am Handy, aber diesmal bleibt etwas hängen."
+    },
+    {
+      "type": "spickzettel",
+      "h": "Die *Lern-Prompts*",
+      "spalten": [
+        {
+          "titel": "Prompt",
+          "punkte": [
+            "„Gib mir nicht die Lösung.“",
+            "„Sag mir, was an meiner Erklärung fehlt.“",
+            "„Mach mir einen Spickzettel mit Quiz.“"
+          ]
+        },
+        {
+          "titel": "Für Eltern",
+          "punkte": [
+            "Gemeinsam ausprobieren",
+            "Altersgrenzen der Tools prüfen",
+            "Ergebnisse nachfragen"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "abschluss",
+      "h": "Abschreiben war gestern.",
+      "ergebnis": "KI als Nachhilfe, die nie die Geduld verliert.",
+      "cta": "Speicher dir das und schick es an *Eltern* mit Schulkind.",
+      "pose": "daumen-hoch",
+      "figSize": 200
+    }
+  ]
+}

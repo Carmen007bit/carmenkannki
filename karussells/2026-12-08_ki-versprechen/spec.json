@@ -1,0 +1,90 @@
+{
+  "serie": "Hype oder Horror? · Das Urteil",
+  "linienStart": {
+    "x": 96,
+    "y": 1010
+  },
+  "linienEnde": {
+    "x1": 200,
+    "x2": 700,
+    "y": 1150
+  },
+  "folien": [
+    {
+      "type": "titel",
+      "claim": "Diese KI-Versprechen sind *Marketing*-Tricks.",
+      "sub": "Ich erkenne sie, weil ich selbst Marketing mache.",
+      "pose": "lupe",
+      "figSize": 240
+    },
+    {
+      "type": "text",
+      "kicker": "Versprechen 1",
+      "h": "„In 5 Minuten zum *perfekten* Text.“",
+      "body": [
+        "Was dran ist: Der erste Entwurf geht wirklich schnell.",
+        "Was nicht: Perfekt wird er erst mit deinem Wissen. Plan die Zeit fürs Prüfen ein."
+      ]
+    },
+    {
+      "type": "text",
+      "kicker": "Versprechen 2",
+      "h": "„Dieses Tool ersetzt dein ganzes *Team*.“",
+      "body": [
+        "Was dran ist: Einzelne Aufgaben gehen schneller.",
+        "Was nicht: Wer entscheidet, wer Verantwortung trägt, wer mit Kunden redet? Das macht kein Tool."
+      ],
+      "pose": "zeigt",
+      "figSize": 220
+    },
+    {
+      "type": "text",
+      "kicker": "Versprechen 3",
+      "h": "„*Geheime* Prompts, die niemand kennt.“",
+      "body": [
+        "Was dran ist: Gute Prompts helfen.",
+        "Was nicht: Geheim sind sie nicht. Gute Prompts sagen klar, was du willst. Das kannst du selbst."
+      ]
+    },
+    {
+      "type": "text",
+      "kicker": "Woran du es erkennst",
+      "h": "Zeitdruck, *Superlative*, kein Beispiel.",
+      "body": [
+        "„Nur heute“, „revolutionär“, „ohne Aufwand“ und nirgends ein echtes Ergebnis? Dann ist es Werbung, keine Anleitung."
+      ]
+    },
+    {
+      "type": "spickzettel",
+      "h": "Urteil: *Hype*.\nAber gut verpackt.",
+      "spalten": [
+        {
+          "titel": "Rote Flaggen",
+          "punkte": [
+            "Zeitdruck",
+            "Superlative",
+            "Kein echtes Beispiel",
+            "Geheimwissen gegen Geld"
+          ]
+        },
+        {
+          "titel": "Grüne Flaggen",
+          "punkte": [
+            "Zeigt Vorher und Nachher",
+            "Nennt Grenzen",
+            "Kostenlos ausprobierbar"
+          ]
+        }
+      ],
+      "skala": 25
+    },
+    {
+      "type": "abschluss",
+      "h": "Kein Trick.\nNur klare Worte.",
+      "ergebnis": "Wer weiß, wie Werbung funktioniert, fällt nicht drauf rein.",
+      "cta": "Welches KI-Versprechen nervt dich am meisten? *Schreib's in die Kommentare.*",
+      "pose": "daumen-hoch",
+      "figSize": 200
+    }
+  ]
+}

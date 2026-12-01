@@ -1,0 +1,18 @@
+{
+  "serie": "KI-Countdown · ein Prompt pro Tag",
+  "linie": [
+    1240,
+    1240
+  ],
+  "folien": [
+    {
+      "type": "countdown",
+      "zahl": "23",
+      "h": "Noch kein *Adventskalender*?",
+      "prompt": "Ich will für [Person, Alter] einen Adventskalender mit 24 kleinen Ideen machen, die nichts kosten. Interessen: [Hobbys]. Gib mir eine Liste von Tag 1 bis 24.",
+      "fuss": "Platzhalter in [Klammern] ersetzen. *Speicher dir das* für später.",
+      "bild": "assets/carmen-comic.png",
+      "bildBreite": 430
+    }
+  ]
+}

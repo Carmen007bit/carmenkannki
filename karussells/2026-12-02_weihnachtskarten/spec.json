@@ -1,0 +1,100 @@
+{
+  "serie": "Guter Rat ist blond · Klingt blond. Ist klug.",
+  "linienStart": {
+    "x": 96,
+    "y": 1010
+  },
+  "linienEnde": {
+    "x1": 200,
+    "x2": 700,
+    "y": 1150
+  },
+  "folien": [
+    {
+      "type": "titel",
+      "claim": "Deine Weihnachtskarte klingt nach *KI*? Muss nicht.",
+      "sub": "Drei Regeln, damit die KI schreibt wie du.",
+      "pose": "denkt",
+      "figSize": 240
+    },
+    {
+      "type": "text",
+      "kicker": "Kennst du das?",
+      "h": "„In dieser *besinnlichen* Zeit“",
+      "body": [
+        "Klingt nett. Klingt nach allen. Und jeder merkt: Das hat die KI geschrieben."
+      ],
+      "pose": "haende-ueber-kopf",
+      "figSize": 220
+    },
+    {
+      "type": "text",
+      "kicker": "Regel 1",
+      "h": "Gib ihr *einen* echten Moment.",
+      "body": [
+        "Das gemeinsame Konzert, der verbrannte Kuchen, das Projekt, das ihr gerettet habt.",
+        "Ein konkreter Moment macht aus Floskeln einen Gruß."
+      ]
+    },
+    {
+      "type": "text",
+      "kicker": "Regel 2",
+      "h": "Sag, wie *du* klingst.",
+      "body": [
+        "„Locker, ein bisschen frech, höchstens vier Sätze, ohne Reim.“",
+        "Je genauer der Ton, desto weniger musst du nachbessern."
+      ],
+      "pose": "zeigt",
+      "figSize": 220
+    },
+    {
+      "type": "text",
+      "kicker": "Regel 3",
+      "h": "*Streich* die Floskeln.",
+      "body": [
+        "„Besinnlich“, „Zauber der Weihnacht“, „ein Jahr voller Momente“: raus damit.",
+        "Schreib dazu: „Keine typischen Weihnachtsfloskeln.“"
+      ]
+    },
+    {
+      "type": "vorher-nachher",
+      "kicker": "Der Beweis",
+      "h": "Gleiche Karte. *Deine* Stimme.",
+      "vorher": "Schreib eine Weihnachtskarte für meine Kollegin.",
+      "nachher": "Karte für Kollegin Jana. Wir haben im Mai *zusammen die Messe gerettet*. Locker, *vier Sätze*, *keine Weihnachtsfloskeln*.",
+      "ergebnis": "Ein Gruß, bei dem Jana sofort weiß, dass er nur für sie ist."
+    },
+    {
+      "type": "spickzettel",
+      "h": "Der *Karten-Prompt*",
+      "spalten": [
+        {
+          "titel": "Rein damit",
+          "punkte": [
+            "Name und Beziehung",
+            "Ein echter Moment",
+            "Dein Ton",
+            "Länge"
+          ]
+        },
+        {
+          "titel": "Dazu sagen",
+          "punkte": [
+            "„Keine Weihnachtsfloskeln.“",
+            "„Ohne Reim.“",
+            "„Gib mir drei Varianten.“"
+          ]
+        }
+      ],
+      "fuss": "Am Ende laut vorlesen. Klingt es nach dir, passt es."
+    },
+    {
+      "type": "abschluss",
+      "h": "Blonde Frage.\nPersönliche Karte.",
+      "ergebnis": "Zehn Karten in einer Stunde, und jede klingt nach dir.",
+      "cta": "Schick das an die Person, die noch *30 Karten* vor sich hat.",
+      "pose": "daumen-hoch",
+      "figSize": 200
+    }
+  ]
+}

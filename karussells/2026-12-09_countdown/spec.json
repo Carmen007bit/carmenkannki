@@ -1,0 +1,18 @@
+{
+  "serie": "KI-Countdown · ein Prompt pro Tag",
+  "folien": [
+    {
+      "type": "countdown",
+      "zahl": "15",
+      "h": "Der Gruß an deine *Kunden*.",
+      "prompt": "Schreib einen Jahresgruß an meine Kunden. Drei Sätze, ohne Floskeln, erwähne unser gemeinsames Projekt [Projekt].",
+      "fuss": "Platzhalter in [Klammern] ersetzen. *Speicher dir das* für später.",
+      "bild": "assets/carmen-comic.png",
+      "bildBreite": 430
+    }
+  ],
+  "linie": [
+    1240,
+    1240
+  ]
+}

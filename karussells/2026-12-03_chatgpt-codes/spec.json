@@ -1,0 +1,88 @@
+{
+  "serie": "Hype oder Horror? · Das Urteil",
+  "linienStart": {
+    "x": 96,
+    "y": 1010
+  },
+  "linienEnde": {
+    "x1": 200,
+    "x2": 700,
+    "y": 1150
+  },
+  "folien": [
+    {
+      "type": "titel",
+      "claim": "Alle posten geheime ChatGPT-*Codes*. Was steckt dahinter?",
+      "sub": "/ELI5, /TLDR, /CHECKLIST: das Urteil.",
+      "pose": "lupe",
+      "figSize": 240
+    },
+    {
+      "type": "text",
+      "kicker": "Die Behauptung",
+      "h": "„Mit diesen Codes schaltest du *geheime* Funktionen frei.“",
+      "body": [
+        "Klingt nach Insiderwissen. Und wird gerade überall geteilt."
+      ]
+    },
+    {
+      "type": "text",
+      "kicker": "Was dran ist",
+      "h": "Die Codes *funktionieren* oft.",
+      "body": [
+        "/ELI5 heißt „explain like I'm five“. Die Abkürzung ist im Netz so verbreitet, dass ChatGPT sie meistens versteht.",
+        "Also kommt eine einfache Erklärung raus."
+      ],
+      "pose": "zeigt",
+      "figSize": 220
+    },
+    {
+      "type": "text",
+      "kicker": "Was nicht dran ist",
+      "h": "Geheim ist daran *nichts*.",
+      "body": [
+        "Es sind keine eingebauten Befehle, sondern ganz normaler Text. ChatGPT errät, was du meinst.",
+        "Manchmal liegt es dabei daneben."
+      ]
+    },
+    {
+      "type": "vorher-nachher",
+      "kicker": "Besser so",
+      "h": "Sag es einfach *aus*.",
+      "vorher": "/ELI5 Inflation",
+      "nachher": "Erklär mir Inflation *so, dass ich es meiner Nichte (12) erklären kann*. *Höchstens fünf Sätze*, mit einem Beispiel aus dem Supermarkt.",
+      "ergebnis": "Klare Worte statt Code: Du bekommst genau das, was du brauchst."
+    },
+    {
+      "type": "spickzettel",
+      "h": "Urteil: *Hype*.\nHarmlos, aber kein Geheimnis.",
+      "spalten": [
+        {
+          "titel": "Statt Code",
+          "punkte": [
+            "/ELI5 → „Erklär es einfach“",
+            "/TLDR → „Fass es in 3 Sätzen“",
+            "/CHECKLIST → „Mach eine Checkliste“"
+          ]
+        },
+        {
+          "titel": "Besser dazu",
+          "punkte": [
+            "Für wen ist es?",
+            "Wie lang?",
+            "Welches Format?"
+          ]
+        }
+      ],
+      "skala": 18
+    },
+    {
+      "type": "abschluss",
+      "h": "Kein Geheimcode.\nNur klare Worte.",
+      "ergebnis": "Wer sagt, was er will, braucht keine Tricks.",
+      "cta": "Schick das an die Person, die gerade *Codes sammelt*.",
+      "pose": "daumen-hoch",
+      "figSize": 200
+    }
+  ]
+}

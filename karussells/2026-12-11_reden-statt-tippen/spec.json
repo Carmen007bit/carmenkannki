@@ -1,0 +1,98 @@
+{
+  "serie": "Guter Rat ist blond · Klingt blond. Ist klug.",
+  "linienStart": {
+    "x": 96,
+    "y": 1010
+  },
+  "linienEnde": {
+    "x1": 200,
+    "x2": 700,
+    "y": 1150
+  },
+  "folien": [
+    {
+      "type": "titel",
+      "claim": "5 Sätze, die du deiner KI *sagst*, statt zu tippen.",
+      "sub": "Ab heute gibt es in ChatGPT nur noch einen Sprachmodus.",
+      "pose": "zeigt",
+      "figSize": 240
+    },
+    {
+      "type": "text",
+      "kicker": "Satz 1 · Im Auto",
+      "h": "„Plan mit mir die *Einkaufsliste*.“",
+      "body": [
+        "„Für vier Leute, drei Abendessen, ich hab noch Nudeln und Tomaten.“"
+      ]
+    },
+    {
+      "type": "text",
+      "kicker": "Satz 2 · Beim Spazieren",
+      "h": "„Mach daraus eine *Mail*.“",
+      "body": [
+        "Einfach drauflos erzählen. Dann: „Mach daraus eine kurze, freundliche Mail an meine Kollegin.“"
+      ],
+      "pose": "zeigt",
+      "figSize": 220
+    },
+    {
+      "type": "text",
+      "kicker": "Satz 3 · Vor dem Gespräch",
+      "h": "„Spiel meinen *Chef*.“",
+      "body": [
+        "„Ich will mehr Gehalt. Stell mir die schwierigen Fragen, die er stellen würde.“"
+      ]
+    },
+    {
+      "type": "text",
+      "kicker": "Satz 4 · In der Küche",
+      "h": "„Was koche ich *daraus*?“",
+      "body": [
+        "Zutaten aufzählen, Hände bleiben im Teig."
+      ]
+    },
+    {
+      "type": "text",
+      "kicker": "Satz 5 · Immer am Anfang",
+      "h": "„Antworte *kurz*.“",
+      "body": [
+        "Sonst redet die KI länger als du. Ein Satz zu Beginn spart viel Zuhören."
+      ],
+      "pose": "daumen-hoch",
+      "figSize": 220
+    },
+    {
+      "type": "spickzettel",
+      "h": "Die *5 Sätze*",
+      "spalten": [
+        {
+          "titel": "Sag einfach",
+          "punkte": [
+            "„Plan mit mir …“",
+            "„Mach daraus eine Mail.“",
+            "„Spiel meinen Chef.“",
+            "„Was koche ich daraus?“",
+            "„Antworte kurz.“"
+          ]
+        },
+        {
+          "titel": "Gut zu wissen",
+          "punkte": [
+            "Deine alten Chats bleiben",
+            "Text-Chat bleibt wie er ist",
+            "Funktionen vorher kurz testen"
+          ]
+        }
+      ],
+      "fuss": "Stand 11.12.2026, laut OpenAI."
+    },
+    {
+      "type": "abschluss",
+      "h": "Hände frei.\nKopf frei.",
+      "ergebnis": "Eine Mail in einer Minute, ohne einen Buchstaben zu tippen.",
+      "cta": "*Speicher dir das* und probier heute einen der Sätze aus.",
+      "pose": "daumen-hoch",
+      "figSize": 200
+    }
+  ]
+}

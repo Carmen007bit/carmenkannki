@@ -1,0 +1,88 @@
+{
+  "serie": "Guter Rat ist blond · Klingt blond. Ist klug.",
+  "linienStart": {
+    "x": 96,
+    "y": 1010
+  },
+  "linienEnde": {
+    "x1": 200,
+    "x2": 700,
+    "y": 1150
+  },
+  "folien": [
+    {
+      "type": "titel",
+      "claim": "Du redest mit ChatGPT? Ab 11. Dezember klingt es *anders*.",
+      "sub": "Was sich ändert und was du jetzt tun kannst.",
+      "pose": "denkt",
+      "figSize": 240
+    },
+    {
+      "type": "text",
+      "kicker": "Was passiert",
+      "h": "Zwei Sprachmodi *verschwinden*.",
+      "body": [
+        "OpenAI stellt die bisherigen Sprachmodi „Standard“ und „Advanced Voice“ am 11. Dezember ein.",
+        "Danach sprichst du automatisch mit dem neuen Modus GPT-Live."
+      ]
+    },
+    {
+      "type": "text",
+      "kicker": "Was bleibt",
+      "h": "Deine Chats sind *nicht* weg.",
+      "body": [
+        "Alte Gespräche bleiben im Verlauf. Du kannst sie per Text oder Stimme weiterführen."
+      ],
+      "pose": "zeigt",
+      "figSize": 220
+    },
+    {
+      "type": "text",
+      "kicker": "Was du jetzt tust",
+      "h": "Probier GPT-Live *vorher* aus.",
+      "body": [
+        "Nicht erst, wenn du es im Auto brauchst. Teste es einmal mit einer echten Aufgabe: Einkaufsliste, Mail diktieren, Termin planen."
+      ]
+    },
+    {
+      "type": "text",
+      "kicker": "Mein Tipp",
+      "h": "Sag ihm, wie du *redest*.",
+      "body": [
+        "„Antworte kurz, ich höre im Auto zu.“ Oder: „Frag nach, wenn ich nuschle.“",
+        "Ein Satz am Anfang spart viele Wiederholungen."
+      ]
+    },
+    {
+      "type": "spickzettel",
+      "h": "Dein *Plan* für den 11.12.",
+      "spalten": [
+        {
+          "titel": "Bis dahin",
+          "punkte": [
+            "GPT-Live einmal testen",
+            "Eine echte Aufgabe probieren",
+            "Ton und Länge sagen"
+          ]
+        },
+        {
+          "titel": "Gut zu wissen",
+          "punkte": [
+            "Verlauf bleibt erhalten",
+            "Umstellung passiert automatisch",
+            "Text-Chat ändert sich nicht"
+          ]
+        }
+      ],
+      "fuss": "Stand 29.11.2026, laut OpenAI."
+    },
+    {
+      "type": "abschluss",
+      "h": "Kein Grund\nzur Panik.",
+      "ergebnis": "Zehn Minuten testen, und am 11. Dezember läuft alles.",
+      "cta": "Schick das an die Person, die *jeden Morgen* mit ChatGPT redet.",
+      "pose": "daumen-hoch",
+      "figSize": 200
+    }
+  ]
+}

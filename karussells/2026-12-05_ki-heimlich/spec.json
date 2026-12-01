@@ -1,0 +1,56 @@
+{
+  "serie": "Ohne Filter · Klartext",
+  "linienStart": {
+    "x": 96,
+    "y": 1010
+  },
+  "linienEnde": {
+    "x1": 200,
+    "x2": 700,
+    "y": 1150
+  },
+  "folien": [
+    {
+      "type": "titel",
+      "claim": "Jede Zweite nutzt KI *heimlich* im Job. Und jetzt?",
+      "sub": "Klartext zur Schatten-KI.",
+      "pose": "denkt",
+      "figSize": 240
+    },
+    {
+      "type": "text",
+      "kicker": "Die Zahl",
+      "h": "Fast *jede/r Zweite* fragt nicht.",
+      "body": [
+        "Laut einer Umfrage unter Büroangestellten nutzt fast die Hälfte KI-Tools ohne Freigabe der Führungskraft."
+      ]
+    },
+    {
+      "type": "text",
+      "kicker": "Mein Klartext",
+      "h": "Nicht die KI ist das Problem. Das *Heimliche* ist es.",
+      "body": [
+        "Wer heimlich arbeitet, fragt nicht nach Datenschutz, teilt keine guten Tricks und steht allein da, wenn etwas schiefgeht."
+      ],
+      "pose": "zeigt",
+      "figSize": 220
+    },
+    {
+      "type": "text",
+      "kicker": "Was hilft",
+      "h": "Offen *fragen*.",
+      "body": [
+        "Sag deiner Führungskraft, wofür du KI nutzt und was es bringt. Die meisten Firmen regeln das lieber, als es zu verbieten."
+      ]
+    },
+    {
+      "type": "abschluss",
+      "h": "Raus aus\nder Grauzone.",
+      "ergebnis": "Offen nutzen heißt: besser nutzen.",
+      "cta": "Und bei dir: Darfst du KI im Job *offiziell* nutzen? Ja, nein, keine Ahnung? Schreib's in die Kommentare.",
+      "pose": "daumen-hoch",
+      "figSize": 200
+    }
+  ],
+  "invers": true
+}

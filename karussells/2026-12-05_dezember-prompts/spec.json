@@ -1,0 +1,97 @@
+{
+  "serie": "Guter Rat ist blond · Klingt blond. Ist klug.",
+  "linienStart": {
+    "x": 96,
+    "y": 1010
+  },
+  "linienEnde": {
+    "x1": 200,
+    "x2": 700,
+    "y": 1150
+  },
+  "folien": [
+    {
+      "type": "titel",
+      "claim": "5 Prompts, die dir den *Dezember* retten.",
+      "sub": "Für alle, deren Kalender jetzt schon voll ist.",
+      "pose": "haende-ueber-kopf",
+      "figSize": 240
+    },
+    {
+      "type": "text",
+      "kicker": "Prompt 1 · Essen",
+      "h": "Der *Wochenplan*.",
+      "body": [
+        "„Plane Abendessen für 5 Tage, 4 Personen, max. 30 Minuten, ein Kind isst kein Gemüse. Mit Einkaufsliste nach Supermarkt-Bereichen.“"
+      ]
+    },
+    {
+      "type": "text",
+      "kicker": "Prompt 2 · Termine",
+      "h": "Das *Chaos* sortieren.",
+      "body": [
+        "„Hier sind meine Termine bis Weihnachten. Zeig mir, wo es eng wird, und schlag vor, was ich verschieben kann.“"
+      ],
+      "pose": "zeigt",
+      "figSize": 220
+    },
+    {
+      "type": "text",
+      "kicker": "Prompt 3 · Geschenke",
+      "h": "Die *Liste* mit Budget.",
+      "body": [
+        "„Ich habe 300 € für 8 Personen. Verteile das Budget und mach eine Liste, wem ich was schenke und bis wann ich es bestellen muss.“"
+      ]
+    },
+    {
+      "type": "text",
+      "kicker": "Prompt 4 · Grüße",
+      "h": "Die *Karten*.",
+      "body": [
+        "„Schreib einen kurzen Weihnachtsgruß an [Name]. Unser Moment dieses Jahr: [Moment]. Locker, keine Floskeln.“"
+      ]
+    },
+    {
+      "type": "text",
+      "kicker": "Prompt 5 · Ruhe",
+      "h": "Der *Notfallplan*.",
+      "body": [
+        "„Ich bin im Dezember überlastet. Hilf mir, drei Dinge zu finden, die ich dieses Jahr einfach weglasse.“"
+      ],
+      "pose": "daumen-hoch",
+      "figSize": 220
+    },
+    {
+      "type": "spickzettel",
+      "h": "Die *5 Prompts*",
+      "spalten": [
+        {
+          "titel": "Prompt",
+          "punkte": [
+            "1 · Essensplan + Einkaufsliste",
+            "2 · Termine sortieren",
+            "3 · Geschenke-Budget",
+            "4 · Weihnachtsgrüße",
+            "5 · Was weglassen?"
+          ]
+        },
+        {
+          "titel": "Immer dazu",
+          "punkte": [
+            "Personen und Budget",
+            "Zeitrahmen",
+            "Was du nicht willst"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "abschluss",
+      "h": "Fünf Prompts.\nEin ruhigerer Dezember.",
+      "ergebnis": "Weniger planen, mehr Glühwein.",
+      "cta": "Speicher dir das und schick es an die Person, die *Weihnachten organisiert*.",
+      "pose": "daumen-hoch",
+      "figSize": 200
+    }
+  ]
+}

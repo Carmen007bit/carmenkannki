@@ -1,0 +1,18 @@
+{
+  "serie": "KI-Countdown · ein Prompt pro Tag",
+  "folien": [
+    {
+      "type": "countdown",
+      "zahl": "16",
+      "h": "Der *Termin*-Entwirrer.",
+      "prompt": "Hier sind meine Termine bis Weihnachten: [Liste]. Wo wird es eng, und was kann ich streichen oder zusammenlegen?",
+      "fuss": "Platzhalter in [Klammern] ersetzen. *Speicher dir das* für später.",
+      "bild": "assets/carmen-comic.png",
+      "bildBreite": 430
+    }
+  ],
+  "linie": [
+    1240,
+    1240
+  ]
+}

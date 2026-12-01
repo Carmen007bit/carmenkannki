@@ -1,0 +1,7 @@
+# Vorschau-Dateien und Zwischenstände der Karussells
+karussells/**/vorschau.html
+karussells/**/0*.png
+__pycache__/
+.DS_Store
+.env
+.mcp.json

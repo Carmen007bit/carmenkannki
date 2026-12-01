@@ -1,0 +1,57 @@
+{
+  "serie": "Guter Rat ist blond · Klingt blond. Ist klug.",
+  "folien": [
+    {
+      "type": "titel",
+      "claim": "Foto statt *abtippen*.",
+      "sub": "Zettel, Rezept, Kassenbon: Die KI macht eine Liste draus.",
+      "pose": "zeigt",
+      "figSize": 240
+    },
+    {
+      "type": "text",
+      "kicker": "So geht's",
+      "h": "Fotografier den *Zettel*.",
+      "body": [
+        "Handschriftliche Einkaufsliste, Omas Rezept, ein Aushang. Foto rein in den Chat."
+      ]
+    },
+    {
+      "type": "text",
+      "kicker": "Der Prompt",
+      "h": "„Mach daraus eine *Liste*.“",
+      "body": [
+        "„Schreib den Text auf dem Foto ab und mach eine sortierte Liste daraus. Markier, was du nicht lesen konntest.“"
+      ],
+      "pose": "zeigt",
+      "figSize": 220
+    },
+    {
+      "type": "text",
+      "kicker": "Wichtig",
+      "h": "Keine *Ausweise*, keine Kontoauszüge.",
+      "body": [
+        "Private Dokumente mit Nummern oder Daten anderer Leute gehören nicht in den Chat."
+      ],
+      "pose": "denkt",
+      "figSize": 220
+    },
+    {
+      "type": "abschluss",
+      "h": "Abtippen war\ngestern.",
+      "ergebnis": "Aus fünf Minuten Tippen werden zehn Sekunden.",
+      "cta": "*Speicher dir das* für die nächste Einkaufsliste.",
+      "pose": "daumen-hoch",
+      "figSize": 200
+    }
+  ],
+  "linienStart": {
+    "x": 96,
+    "y": 1010
+  },
+  "linienEnde": {
+    "x1": 200,
+    "x2": 700,
+    "y": 1150
+  }
+}

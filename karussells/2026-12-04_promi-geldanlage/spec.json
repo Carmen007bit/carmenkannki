@@ -1,0 +1,92 @@
+{
+  "serie": "Hype oder Horror? · Das Urteil",
+  "linienStart": {
+    "x": 96,
+    "y": 1010
+  },
+  "linienEnde": {
+    "x1": 200,
+    "x2": 700,
+    "y": 1150
+  },
+  "folien": [
+    {
+      "type": "titel",
+      "claim": "Promi empfiehlt Geldanlage? Das ist *KI*.",
+      "sub": "Wie gefälschte Werbung funktioniert und wie du sie erkennst.",
+      "pose": "lupe",
+      "figSize": 240
+    },
+    {
+      "type": "text",
+      "kicker": "Die Masche",
+      "h": "Bekanntes Gesicht. *Unglaubliche* Rendite.",
+      "body": [
+        "Ein Video oder Artikel, in dem ein Promi von seiner Geldanlage schwärmt. Gesicht und Stimme sind mit KI gefälscht.",
+        "Polizei und Verbraucherzentralen warnen gerade davor."
+      ],
+      "pose": "haende-ueber-kopf",
+      "figSize": 220
+    },
+    {
+      "type": "text",
+      "kicker": "Warnsignal 1",
+      "h": "*Promis* verkaufen keine Geldanlagen.",
+      "body": [
+        "Schon gar nicht über Werbeanzeigen auf Social Media. Taucht ein bekanntes Gesicht mit Rendite-Versprechen auf: Betrug."
+      ]
+    },
+    {
+      "type": "text",
+      "kicker": "Warnsignal 2",
+      "h": "*Zu gut*, um wahr zu sein.",
+      "body": [
+        "Hohe Gewinne ohne Risiko, „nur noch heute“, angebliche Aktien bekannter KI-Firmen vor dem Börsengang.",
+        "Genau so klingen die Fallen."
+      ],
+      "pose": "zeigt",
+      "figSize": 220
+    },
+    {
+      "type": "text",
+      "kicker": "Der Check",
+      "h": "Frag die *BaFin*.",
+      "body": [
+        "In der Unternehmensdatenbank der Finanzaufsicht siehst du, ob ein Anbieter zugelassen ist. Die BaFin veröffentlicht auch Warnungen vor unerlaubten Anbietern."
+      ]
+    },
+    {
+      "type": "spickzettel",
+      "h": "Urteil: *Horror*.\nAber durchschaubar.",
+      "spalten": [
+        {
+          "titel": "Prüfen",
+          "punkte": [
+            "Ist der Anbieter bei der BaFin?",
+            "Gibt es ein echtes Impressum?",
+            "Steht der Promi wirklich dahinter?"
+          ]
+        },
+        {
+          "titel": "Finger weg",
+          "punkte": [
+            "Rendite ohne Risiko",
+            "Zeitdruck",
+            "Zahlung in Krypto",
+            "Kontakt nur per WhatsApp"
+          ]
+        }
+      ],
+      "fuss": "Schon gezahlt? Sofort Bank und Polizei informieren.",
+      "skala": 90
+    },
+    {
+      "type": "abschluss",
+      "h": "Kein Promi.\nKein Geld weg.",
+      "ergebnis": "Ein Check bei der BaFin dauert zwei Minuten.",
+      "cta": "Schick das an die Person, die gerade *in Aktien* einsteigen will.",
+      "pose": "daumen-hoch",
+      "figSize": 200
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "serie": "Guter Rat ist blond · Klingt blond. Ist klug.",
+  "linienStart": {
+    "x": 96,
+    "y": 1010
+  },
+  "linienEnde": {
+    "x1": 200,
+    "x2": 700,
+    "y": 1150
+  },
+  "folien": [
+    {
+      "type": "titel",
+      "claim": "Der Geschenke-Prompt, der nicht nur *Socken* vorschlägt.",
+      "sub": "Warum die KI dir Langweiliges vorschlägt und wie du das änderst.",
+      "pose": "denkt",
+      "figSize": 240
+    },
+    {
+      "type": "text",
+      "kicker": "Kennst du das?",
+      "h": "„Geschenkidee für meine Schwester?“",
+      "body": [
+        "Und die KI antwortet: Kerze, Schal, Gutschein.",
+        "Nicht weil sie doof ist. Sondern weil sie deine Schwester *nicht kennt*."
+      ],
+      "pose": "haende-ueber-kopf",
+      "figSize": 220
+    },
+    {
+      "type": "text",
+      "kicker": "Schritt 1",
+      "h": "Erzähl von der *Person*, nicht vom Anlass.",
+      "body": [
+        "Was macht sie am Wochenende? Worüber regt sie sich auf? Was hat sie zuletzt begeistert?",
+        "Drei echte Details schlagen jede Altersangabe."
+      ]
+    },
+    {
+      "type": "text",
+      "kicker": "Schritt 2",
+      "h": "Setz *Grenzen*.",
+      "body": [
+        "Budget, was sie schon hat, was du auf keinen Fall willst.",
+        "„Keine Deko, keine Gutscheine, höchstens 40 Euro.“"
+      ]
+    },
+    {
+      "type": "text",
+      "kicker": "Schritt 3",
+      "h": "Lass dich *fragen*.",
+      "body": [
+        "Schreib dazu: „Stell mir erst drei Fragen, bevor du Vorschläge machst.“",
+        "So holt die KI sich, was ihr fehlt, statt zu raten."
+      ],
+      "pose": "zeigt",
+      "figSize": 220
+    },
+    {
+      "type": "vorher-nachher",
+      "kicker": "Der Beweis",
+      "h": "Gleiche KI. *Andere* Ideen.",
+      "vorher": "Geschenkidee für meine Schwester, 35.",
+      "nachher": "Meine Schwester *wandert jedes Wochenende*, *hasst Kram*, trinkt morgens Tee auf dem Balkon. Max. 40 €, keine Deko. *Stell mir erst drei Fragen.*",
+      "ergebnis": "Statt Schal und Kerze bekommst du Ideen, die zu ihr passen."
+    },
+    {
+      "type": "spickzettel",
+      "h": "Der *Geschenke-Prompt*",
+      "spalten": [
+        {
+          "titel": "Rein damit",
+          "punkte": [
+            "Drei Details aus ihrem Alltag",
+            "Was sie schon hat",
+            "Budget",
+            "Was du nicht willst"
+          ]
+        },
+        {
+          "titel": "Dazu sagen",
+          "punkte": [
+            "„Stell mir erst drei Fragen.“",
+            "„Gib mir fünf Ideen mit Begründung.“",
+            "„Keine Gutscheine.“"
+          ]
+        }
+      ],
+      "fuss": "Vorschläge immer selbst prüfen: Preis, Verfügbarkeit, Händler."
+    },
+    {
+      "type": "abschluss",
+      "h": "Blonde Frage.\nPersönliches Geschenk.",
+      "ergebnis": "Fünf Ideen, die nach dir klingen, nicht nach Kaufhaus.",
+      "cta": "*Speicher dir den Prompt* für später und schick ihn an die Person, die noch keine Geschenkidee hat.",
+      "pose": "daumen-hoch",
+      "figSize": 200
+    }
+  ]
+}

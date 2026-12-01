@@ -1,0 +1,18 @@
+{
+  "serie": "KI-Countdown · ein Prompt pro Tag",
+  "linie": [
+    1240,
+    1240
+  ],
+  "folien": [
+    {
+      "type": "countdown",
+      "zahl": "20",
+      "h": "Freundlich *Nein* sagen.",
+      "prompt": "Formulier eine freundliche Absage für [Einladung/Anfrage]. Ohne Ausrede, ohne schlechtes Gewissen, zwei Sätze.",
+      "fuss": "Platzhalter in [Klammern] ersetzen. *Speicher dir das* für später.",
+      "bild": "assets/carmen-comic.png",
+      "bildBreite": 430
+    }
+  ]
+}

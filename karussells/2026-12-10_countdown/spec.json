@@ -1,0 +1,18 @@
+{
+  "serie": "KI-Countdown · ein Prompt pro Tag",
+  "folien": [
+    {
+      "type": "countdown",
+      "zahl": "14",
+      "h": "Das *Geschenk*-Budget.",
+      "prompt": "Ich habe [Betrag] € für [Anzahl] Personen. Verteil das fair und schlag für jede Person eine Idee vor: [Personen mit je einem Hobby].",
+      "fuss": "Platzhalter in [Klammern] ersetzen. *Speicher dir das* für später.",
+      "bild": "assets/carmen-comic.png",
+      "bildBreite": 430
+    }
+  ],
+  "linie": [
+    1240,
+    1240
+  ]
+}

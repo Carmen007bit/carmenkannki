@@ -1,0 +1,55 @@
+{
+  "serie": "Hype oder Horror? · Das Urteil",
+  "folien": [
+    {
+      "type": "titel",
+      "claim": "Weiß ChatGPT, was *heute* passiert ist?",
+      "sub": "Nicht immer. Und das ist wichtig.",
+      "pose": "lupe",
+      "figSize": 240
+    },
+    {
+      "type": "text",
+      "kicker": "Was dran ist",
+      "h": "Mit *Websuche* schon.",
+      "body": [
+        "Wenn die KI im Netz sucht, kann sie Aktuelles finden. Dann zeigt sie meistens Quellen an."
+      ]
+    },
+    {
+      "type": "text",
+      "kicker": "Was nicht dran ist",
+      "h": "Ohne Websuche *rät* sie.",
+      "body": [
+        "Dann antwortet sie aus ihrem Trainingswissen. Das kann Monate alt sein und klingt trotzdem sicher."
+      ],
+      "pose": "zeigt",
+      "figSize": 220
+    },
+    {
+      "type": "text",
+      "kicker": "Was du tust",
+      "h": "Frag nach der *Quelle*.",
+      "body": [
+        "„Woher weißt du das? Gib mir den Link.“ Kein Link, kein Datum? Dann selbst nachschauen."
+      ]
+    },
+    {
+      "type": "abschluss",
+      "h": "Urteil: halb Hype,\nhalb Horror.",
+      "ergebnis": "Mit Quelle top, ohne Quelle Vorsicht.",
+      "cta": "*Schick das* an die Person, die ChatGPT nach den Nachrichten fragt.",
+      "pose": "daumen-hoch",
+      "figSize": 200
+    }
+  ],
+  "linienStart": {
+    "x": 96,
+    "y": 1010
+  },
+  "linienEnde": {
+    "x1": 200,
+    "x2": 700,
+    "y": 1150
+  }
+}

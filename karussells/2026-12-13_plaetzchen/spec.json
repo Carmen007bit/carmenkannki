@@ -1,0 +1,89 @@
+{
+  "serie": "Chaos-Labor · Laborprotokoll",
+  "linienStart": {
+    "x": 96,
+    "y": 1010
+  },
+  "linienEnde": {
+    "x1": 200,
+    "x2": 700,
+    "y": 1150
+  },
+  "folien": [
+    {
+      "type": "titel",
+      "claim": "Plätzchen backen, ohne *einzukaufen*?",
+      "sub": "Der Prompt aus meinem Laborprotokoll vom 3. Advent.",
+      "pose": "denkt",
+      "figSize": 240
+    },
+    {
+      "type": "text",
+      "kicker": "Die Idee",
+      "h": "Foto vom *Vorratsschrank*.",
+      "body": [
+        "Statt Rezept suchen und einkaufen: Die KI schaut, was da ist, und schlägt vor, was daraus geht."
+      ]
+    },
+    {
+      "type": "text",
+      "kicker": "Der Prompt",
+      "h": "Einmal *abtippen*.",
+      "body": [
+        "„Hier ist ein Foto von meinem Vorratsschrank. Welche Plätzchen kann ich damit backen, ohne einzukaufen? Einfach, und Kinder sollen mitmachen können. Gib mir das Rezept mit Mengen.“"
+      ],
+      "pose": "zeigt",
+      "figSize": 220
+    },
+    {
+      "type": "text",
+      "kicker": "Der Check",
+      "h": "Fehlt doch was? *Frag nach*.",
+      "body": [
+        "„Ich habe keine Eier. Was nehme ich stattdessen?“",
+        "Die KI passt das Rezept an, statt dass du losrennst."
+      ]
+    },
+    {
+      "type": "text",
+      "kicker": "Was schiefgehen kann",
+      "h": "Die KI *sieht* nicht alles.",
+      "body": [
+        "Dosen ohne Etikett, Dinge im Hintergrund. Lies die Zutatenliste einmal gegen, bevor du anfängst."
+      ],
+      "pose": "haende-ueber-kopf",
+      "figSize": 220
+    },
+    {
+      "type": "spickzettel",
+      "h": "Der *Plätzchen-Prompt*",
+      "spalten": [
+        {
+          "titel": "Rein damit",
+          "punkte": [
+            "Foto vom Schrank",
+            "„Ohne einzukaufen“",
+            "„Einfach, mit Kindern“",
+            "„Mit Mengen“"
+          ]
+        },
+        {
+          "titel": "Danach",
+          "punkte": [
+            "Zutaten gegenlesen",
+            "Fehlt was? Nachfragen",
+            "Backzeit im Blick behalten"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "abschluss",
+      "h": "Kein Einkauf.\nTrotzdem Plätzchen.",
+      "ergebnis": "[CARMEN: dein echtes Ergebnis aus dem Video, z. B. Zutaten, Minuten, Note]",
+      "cta": "*Speicher dir den Prompt* für den nächsten Adventssonntag.",
+      "pose": "daumen-hoch",
+      "figSize": 200
+    }
+  ]
+}

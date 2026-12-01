@@ -1,0 +1,18 @@
+{
+  "serie": "KI-Countdown · ein Prompt pro Tag",
+  "linie": [
+    1240,
+    1240
+  ],
+  "folien": [
+    {
+      "type": "countdown",
+      "zahl": "18",
+      "h": "Die *Nikolaus*-Geschichte.",
+      "prompt": "Schreib eine Nikolaus-Geschichte zum Vorlesen, drei Minuten. Hauptfigur: [Vorname], [Alter]. Das hat [Vorname] dieses Jahr toll gemacht: [..].",
+      "fuss": "Platzhalter in [Klammern] ersetzen. *Speicher dir das* für später.",
+      "bild": "assets/carmen-comic.png",
+      "bildBreite": 430
+    }
+  ]
+}

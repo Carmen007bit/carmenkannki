@@ -1,0 +1,18 @@
+{
+  "serie": "KI-Countdown · ein Prompt pro Tag",
+  "linie": [
+    1240,
+    1240
+  ],
+  "folien": [
+    {
+      "type": "countdown",
+      "zahl": "19",
+      "h": "Der *Nikolaus*-Stiefel.",
+      "prompt": "Gib mir 5 Ideen für den Nikolausstiefel für [Alter], unter 5 € pro Stück, und keine Süßigkeiten.",
+      "fuss": "Platzhalter in [Klammern] ersetzen. *Speicher dir das* für später.",
+      "bild": "assets/carmen-comic.png",
+      "bildBreite": 430
+    }
+  ]
+}

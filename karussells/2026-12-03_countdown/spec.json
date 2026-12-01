@@ -1,0 +1,18 @@
+{
+  "serie": "KI-Countdown · ein Prompt pro Tag",
+  "linie": [
+    1240,
+    1240
+  ],
+  "folien": [
+    {
+      "type": "countdown",
+      "zahl": "21",
+      "h": "Die Rede für die *Weihnachtsfeier*.",
+      "prompt": "Ich soll bei der Weihnachtsfeier kurz was sagen. Eine Minute, locker, ohne Kitsch. Erwähne [Highlight des Jahres] und danke [wem].",
+      "fuss": "Platzhalter in [Klammern] ersetzen. *Speicher dir das* für später.",
+      "bild": "assets/carmen-comic.png",
+      "bildBreite": 430
+    }
+  ]
+}

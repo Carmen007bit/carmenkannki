@@ -1,0 +1,99 @@
+{
+  "serie": "Guter Rat ist blond · Klingt blond. Ist klug.",
+  "linienStart": {
+    "x": 96,
+    "y": 1010
+  },
+  "linienEnde": {
+    "x1": 200,
+    "x2": 700,
+    "y": 1150
+  },
+  "folien": [
+    {
+      "type": "titel",
+      "claim": "Wichteln im Büro? Das *10-Euro*-Geschenk in einer Minute.",
+      "sub": "Ein Prompt, der nicht nach Notlösung aussieht.",
+      "pose": "denkt",
+      "figSize": 240
+    },
+    {
+      "type": "text",
+      "kicker": "Kennst du das?",
+      "h": "Du ziehst *Thomas aus der Buchhaltung*.",
+      "body": [
+        "Du kennst ihn kaum. Budget: 10 Euro. Abgabe: morgen.",
+        "Ergebnis meistens: Tasse. Wieder."
+      ],
+      "pose": "haende-ueber-kopf",
+      "figSize": 220
+    },
+    {
+      "type": "text",
+      "kicker": "Schritt 1",
+      "h": "Sammle *zwei* Beobachtungen.",
+      "body": [
+        "Was steht auf seinem Schreibtisch? Worüber redet er in der Kaffeeküche?",
+        "Zwei Kleinigkeiten reichen der KI."
+      ]
+    },
+    {
+      "type": "text",
+      "kicker": "Schritt 2",
+      "h": "Der *Prompt*.",
+      "body": [
+        "„Ich brauche ein Wichtelgeschenk für einen Kollegen, max. 10 €. Er trinkt Tee und fährt Rad. Gib mir 5 Ideen, die man im Supermarkt oder Drogeriemarkt bekommt, mit Begründung.“"
+      ],
+      "pose": "zeigt",
+      "figSize": 220
+    },
+    {
+      "type": "text",
+      "kicker": "Schritt 3",
+      "h": "Mach es *persönlich*.",
+      "body": [
+        "„Schreib mir dazu einen witzigen Zweizeiler für die Karte.“",
+        "Der Spruch macht aus 10 Euro ein Geschenk, über das gelacht wird."
+      ]
+    },
+    {
+      "type": "vorher-nachher",
+      "kicker": "Der Beweis",
+      "h": "Gleiches Budget. *Bessere* Idee.",
+      "vorher": "Wichtelgeschenk für Kollegen, 10 €",
+      "nachher": "Kollege, *trinkt Tee, fährt Rad*, max. 10 €, *aus dem Supermarkt*, 5 Ideen mit Begründung, *plus Zweizeiler*",
+      "ergebnis": "Statt Tasse: eine Idee, die zeigt, dass du hingeschaut hast."
+    },
+    {
+      "type": "spickzettel",
+      "h": "Der *Wichtel-Prompt*",
+      "spalten": [
+        {
+          "titel": "Rein damit",
+          "punkte": [
+            "Zwei Beobachtungen",
+            "Budget",
+            "Wo kaufen",
+            "Anzahl Ideen"
+          ]
+        },
+        {
+          "titel": "Dazu",
+          "punkte": [
+            "„Mit Begründung“",
+            "„Plus Kartenspruch“",
+            "„Keine Tassen“"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "abschluss",
+      "h": "Zehn Euro.\nNull Verlegenheit.",
+      "ergebnis": "Ein Geschenk, das nach Mühe aussieht und eine Minute gedauert hat.",
+      "cta": "*Schick das* an die Person, die beim Wichteln immer zu spät dran ist.",
+      "pose": "daumen-hoch",
+      "figSize": 200
+    }
+  ]
+}

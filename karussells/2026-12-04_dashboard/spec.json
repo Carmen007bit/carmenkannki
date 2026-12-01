@@ -1,0 +1,96 @@
+{
+  "serie": "Chaos-Labor · Laborprotokoll",
+  "linienStart": {
+    "x": 96,
+    "y": 1010
+  },
+  "linienEnde": {
+    "x1": 200,
+    "x2": 700,
+    "y": 1150
+  },
+  "folien": [
+    {
+      "type": "titel",
+      "claim": "Ein Marketing-*Dashboard* mit drei Prompts.",
+      "sub": "Ohne Excel-Kenntnisse. Ohne Tool-Abo.",
+      "pose": "denkt",
+      "figSize": 240
+    },
+    {
+      "type": "text",
+      "kicker": "Das Problem",
+      "h": "Zahlen *überall*, Überblick nirgends.",
+      "body": [
+        "Instagram hier, Newsletter da, Website woanders. Und am Monatsende fragst du dich: Was hat eigentlich funktioniert?"
+      ],
+      "pose": "haende-ueber-kopf",
+      "figSize": 220
+    },
+    {
+      "type": "text",
+      "kicker": "Prompt 1 · Aufräumen",
+      "h": "„Mach daraus *eine* Tabelle.“",
+      "body": [
+        "Exportierte Zahlen reinkopieren und schreiben: „Fasse diese Daten in einer Tabelle zusammen: Datum, Kanal, Reichweite, Klicks.“"
+      ]
+    },
+    {
+      "type": "text",
+      "kicker": "Prompt 2 · Auswählen",
+      "h": "„Welche *drei* Zahlen zählen?“",
+      "body": [
+        "„Mein Ziel ist [Ziel]. Welche drei Kennzahlen zeigen, ob ich es erreiche? Rechne sie für jeden Monat aus.“"
+      ],
+      "pose": "zeigt",
+      "figSize": 220
+    },
+    {
+      "type": "text",
+      "kicker": "Prompt 3 · Zeigen",
+      "h": "„Mach ein *Dashboard* daraus.“",
+      "body": [
+        "„Stell die drei Kennzahlen als Diagramme dar und schreib darunter in zwei Sätzen, was auffällt.“"
+      ]
+    },
+    {
+      "type": "text",
+      "kicker": "Was schiefgehen kann",
+      "h": "KI rechnet *nicht* immer richtig.",
+      "body": [
+        "Prüf zwei, drei Werte selbst nach. Wenn etwas komisch aussieht: „Zeig mir, wie du das berechnet hast.“"
+      ]
+    },
+    {
+      "type": "spickzettel",
+      "h": "Die *drei* Prompts",
+      "spalten": [
+        {
+          "titel": "Prompt",
+          "punkte": [
+            "1 · „Fasse die Daten in einer Tabelle zusammen.“",
+            "2 · „Welche 3 Kennzahlen zeigen mein Ziel?“",
+            "3 · „Stell sie als Diagramme dar.“"
+          ]
+        },
+        {
+          "titel": "Dazu",
+          "punkte": [
+            "Eigene Zahlen nutzen",
+            "Ziel nennen",
+            "Stichproben prüfen"
+          ]
+        }
+      ],
+      "fuss": "Keine Kundendaten reinkopieren, nur Kennzahlen."
+    },
+    {
+      "type": "abschluss",
+      "h": "Drei Prompts.\nEin Überblick.",
+      "ergebnis": "Monatsbericht in 15 Minuten statt an einem halben Tag.",
+      "cta": "*Speicher dir die Prompts* für später und schick sie an die Person, die den Monatsbericht macht.",
+      "pose": "daumen-hoch",
+      "figSize": 200
+    }
+  ]
+}
