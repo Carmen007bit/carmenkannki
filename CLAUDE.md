@@ -34,6 +34,7 @@ Nichts wird ohne Carmens Freigabe veröffentlicht.
 - Zielgruppe: KI-Einsteiger/Neugierige + Berufstätige/Selbstständige; Frauen als Kern, Männer willkommen; nicht zu technisch.
 - In Posts die Zielgruppe nicht nach Geschlecht ansprechen (nicht „Männer willkommen“ schreiben) – gilt nur intern.
 - Strikt getrennt von Smarthirn – nicht vermischen.
+- Tool-offen: Carmen nutzt viele KI-Tools (u. a. ChatGPT, Gemini, Claude, Kimi, Gamma) und steht nicht nur für ChatGPT. Allgemein „die KI“ schreiben oder das passende Tool nennen; ein Tool nur dann namentlich, wenn es um eine Funktion genau dieses Tools geht. Deep Dives zu einzelnen Tools und Tool-Vergleiche für konkrete Aufgaben sind erwünscht, aber nicht coding-technisch. Bei Tool-Themen Carmen fragen, ob sie das Tool kennt und nutzt. Hashtags nicht standardmäßig #chatgpt.
 - CI: „Aubergine & Pink“ – dunkles Aubergine, Serifenschrift, ein hervorgehobenes Wort in Pink (leicht korallig); Untertitel mit Kasten und frei als Varianten. Für Reel-Cover, Karussells, Einzelbilder. Details im Notion-Hub.
 
 ## Säulen (Startmix, nach 4 Wochen anhand Performance anpassen; je Kanal gewichten)
