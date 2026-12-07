@@ -1,0 +1,57 @@
+{
+  "serie": "Hype oder Horror? · Das Urteil",
+  "folien": [
+    {
+      "type": "titel",
+      "claim": "Du hast *gewonnen*? Vorsicht vor Fake-Gewinnspielen.",
+      "sub": "Im Advent haben sie Hochsaison.",
+      "pose": "lupe",
+      "figSize": 240
+    },
+    {
+      "type": "text",
+      "kicker": "Die Masche",
+      "h": "Echtes Logo, *falscher* Account.",
+      "body": [
+        "Ein Account, der aussieht wie die Marke, schreibt dir: „Glückwunsch, du hast gewonnen!“ Bilder und Texte macht die KI in Minuten."
+      ],
+      "pose": "haende-ueber-kopf",
+      "figSize": 220
+    },
+    {
+      "type": "text",
+      "kicker": "Check 1",
+      "h": "Schau auf den *Namen*.",
+      "body": [
+        "Ein Punkt zu viel, ein Buchstabe vertauscht, kaum Beiträge? Das ist nicht die echte Marke."
+      ]
+    },
+    {
+      "type": "text",
+      "kicker": "Check 2",
+      "h": "Gewinn gegen *Daten*? Nein.",
+      "body": [
+        "Wer für einen Gewinn deine Kartendaten, ein Passwort oder eine „Versandgebühr“ will, betrügt dich."
+      ],
+      "pose": "zeigt",
+      "figSize": 220
+    },
+    {
+      "type": "abschluss",
+      "h": "Urteil: Horror.\nAber du erkennst es.",
+      "ergebnis": "Zwei Checks, und der Gewinn bleibt, wo er hingehört: nirgends.",
+      "cta": "*Schick das* an die Person, die bei jedem Adventsgewinnspiel mitmacht.",
+      "pose": "daumen-hoch",
+      "figSize": 200
+    }
+  ],
+  "linienStart": {
+    "x": 96,
+    "y": 1010
+  },
+  "linienEnde": {
+    "x1": 200,
+    "x2": 700,
+    "y": 1150
+  }
+}

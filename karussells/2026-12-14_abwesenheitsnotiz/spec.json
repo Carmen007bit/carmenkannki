@@ -1,0 +1,100 @@
+{
+  "serie": "Guter Rat ist blond · Klingt blond. Ist klug.",
+  "folien": [
+    {
+      "type": "titel",
+      "claim": "Die Abwesenheitsnotiz, die *nicht* peinlich ist.",
+      "sub": "Drei Prompts, und du bist in fünf Minuten raus.",
+      "pose": "denkt",
+      "figSize": 240
+    },
+    {
+      "type": "text",
+      "kicker": "Kennst du das?",
+      "h": "„Ich bin *derzeit* nicht im Büro …“",
+      "body": [
+        "Steif, zu lang, und am Ende weiß trotzdem keiner, wen er stattdessen fragen soll.",
+        "Die Notiz liest jeder, der dir schreibt. Sie darf nach dir klingen."
+      ],
+      "pose": "haende-ueber-kopf",
+      "figSize": 220
+    },
+    {
+      "type": "text",
+      "kicker": "Schritt 1",
+      "h": "Die *Fakten* rein.",
+      "body": [
+        "„Ich bin vom [Datum] bis [Datum] im Urlaub. Vertretung: [Name, Mail]. Dringend nur: [Thema].“",
+        "Mehr braucht die KI nicht."
+      ]
+    },
+    {
+      "type": "text",
+      "kicker": "Schritt 2",
+      "h": "Den *Ton* festlegen.",
+      "body": [
+        "„Schreib daraus eine Abwesenheitsnotiz, maximal vier Sätze, freundlich und locker, aber nicht albern. Kein ‚derzeit‘, kein ‚umgehend‘.“"
+      ],
+      "pose": "zeigt",
+      "figSize": 220
+    },
+    {
+      "type": "text",
+      "kicker": "Schritt 3",
+      "h": "*Zwei* Versionen.",
+      "body": [
+        "„Mach eine Version für Kunden und eine kürzere für Kolleginnen und Kollegen.“",
+        "Viele Mailprogramme können intern und extern unterschiedlich antworten."
+      ]
+    },
+    {
+      "type": "vorher-nachher",
+      "kicker": "Der Beweis",
+      "h": "Gleiche Infos. *Bessere* Notiz.",
+      "vorher": "Schreib eine Abwesenheitsnotiz.",
+      "nachher": "Urlaub *[Datum] bis [Datum]*, Vertretung *[Name]*, dringend nur *[Thema]*, *max. vier Sätze*, freundlich, *ohne Floskeln*",
+      "ergebnis": "Eine Notiz, die in zehn Sekunden gelesen ist und keine Rückfragen auslöst."
+    },
+    {
+      "type": "spickzettel",
+      "h": "Der *Urlaubs*-Spickzettel",
+      "spalten": [
+        {
+          "titel": "Rein damit",
+          "punkte": [
+            "Zeitraum",
+            "Vertretung mit Kontakt",
+            "Was dringend ist",
+            "Wann du antwortest"
+          ]
+        },
+        {
+          "titel": "Raus damit",
+          "punkte": [
+            "„derzeit“, „umgehend“",
+            "Private Handynummer",
+            "Wo du Urlaub machst"
+          ]
+        }
+      ],
+      "fuss": "Den Text einmal selbst lesen, dann einschalten."
+    },
+    {
+      "type": "abschluss",
+      "h": "Laptop zu.\nKopf frei.",
+      "ergebnis": "Fünf Minuten Arbeit, null Rückfragen im Urlaub.",
+      "cta": "*Speicher dir das* für deinen letzten Arbeitstag vor Weihnachten.",
+      "pose": "daumen-hoch",
+      "figSize": 200
+    }
+  ],
+  "linienStart": {
+    "x": 96,
+    "y": 1010
+  },
+  "linienEnde": {
+    "x1": 200,
+    "x2": 700,
+    "y": 1150
+  }
+}

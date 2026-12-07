@@ -1,0 +1,100 @@
+{
+  "serie": "Chaos-Labor · Laborprotokoll",
+  "folien": [
+    {
+      "type": "titel",
+      "claim": "So prüfst du jede KI-Antwort in *60 Sekunden*.",
+      "sub": "Weil sie auch dann sicher klingt, wenn sie falsch liegt.",
+      "pose": "lupe",
+      "figSize": 240
+    },
+    {
+      "type": "text",
+      "kicker": "Das Problem",
+      "h": "Die KI klingt *immer* überzeugt.",
+      "body": [
+        "Ob die Antwort stimmt oder erfunden ist: Der Ton ist derselbe.",
+        "Deshalb gehört ein kurzer Check zu jeder wichtigen Antwort."
+      ],
+      "pose": "haende-ueber-kopf",
+      "figSize": 220
+    },
+    {
+      "type": "text",
+      "kicker": "Sekunde 0–15",
+      "h": "Frag nach der *Quelle*.",
+      "body": [
+        "„Woher hast du das? Gib mir den Link.“",
+        "Kein Link oder ein Link, der ins Leere führt? Dann ist Vorsicht angesagt."
+      ]
+    },
+    {
+      "type": "text",
+      "kicker": "Sekunde 15–30",
+      "h": "Frag, wie *sicher* sie ist.",
+      "body": [
+        "„Wie sicher bist du, und welcher Teil könnte falsch sein?“",
+        "Gute Antworten nennen dann selbst die wackligen Stellen."
+      ],
+      "pose": "zeigt",
+      "figSize": 220
+    },
+    {
+      "type": "text",
+      "kicker": "Sekunde 30–45",
+      "h": "Prüf *eine* Zahl selbst.",
+      "body": [
+        "Nimm die wichtigste Zahl, das Datum oder den Namen und such kurz selbst danach.",
+        "Stimmt die Stichprobe nicht, stimmt der Rest oft auch nicht."
+      ]
+    },
+    {
+      "type": "text",
+      "kicker": "Sekunde 45–60",
+      "h": "Frag eine *zweite* KI.",
+      "body": [
+        "Dieselbe Frage an ein anderes Tool, zum Beispiel Gemini, Claude oder ChatGPT.",
+        "Widersprechen sich die beiden, schaust du genauer hin."
+      ]
+    },
+    {
+      "type": "spickzettel",
+      "h": "Der *60-Sekunden*-Check",
+      "spalten": [
+        {
+          "titel": "Fragen",
+          "punkte": [
+            "„Woher hast du das?“",
+            "„Wie sicher bist du?“",
+            "„Was könnte falsch sein?“"
+          ]
+        },
+        {
+          "titel": "Selbst tun",
+          "punkte": [
+            "Eine Zahl prüfen",
+            "Zweite KI fragen",
+            "Bei Geld, Gesundheit, Recht: Fachleute"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "abschluss",
+      "h": "Eine Minute.\nKein Reinfall.",
+      "ergebnis": "Aus „klingt gut“ wird „stimmt“.",
+      "cta": "*Speicher dir das* für die nächste Antwort, die zu gut klingt.",
+      "pose": "daumen-hoch",
+      "figSize": 200
+    }
+  ],
+  "linienStart": {
+    "x": 96,
+    "y": 1010
+  },
+  "linienEnde": {
+    "x1": 200,
+    "x2": 700,
+    "y": 1150
+  }
+}

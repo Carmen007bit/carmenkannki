@@ -1,0 +1,18 @@
+{
+  "serie": "KI-Countdown · ein Prompt pro Tag",
+  "folien": [
+    {
+      "type": "countdown",
+      "zahl": "7",
+      "h": "Die *Übergabe* vor dem Urlaub.",
+      "prompt": "Ich bin ab [Datum] im Urlaub. Mach aus diesen offenen Aufgaben eine Übergabe für meine Vertretung, kurz und mit Ansprechpartnern: [Liste].",
+      "fuss": "Platzhalter in [Klammern] ersetzen. *Speicher dir das* für später.",
+      "bild": "assets/carmen-comic.png",
+      "bildBreite": 430
+    }
+  ],
+  "linie": [
+    1240,
+    1240
+  ]
+}

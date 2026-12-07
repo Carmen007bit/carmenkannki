@@ -1,0 +1,90 @@
+{
+  "serie": "Guter Rat ist blond · Klingt blond. Ist klug.",
+  "folien": [
+    {
+      "type": "titel",
+      "claim": "Das persönlichste Geschenk? Eine *Geschichte*.",
+      "sub": "Der Prompt für eine Weihnachtsgeschichte, in der sie die Heldin ist.",
+      "pose": "denkt",
+      "figSize": 240
+    },
+    {
+      "type": "text",
+      "kicker": "Die Idee",
+      "h": "Ein Geschenk, das es nur *einmal* gibt.",
+      "body": [
+        "Für Mama, Oma oder die beste Freundin: eine Weihnachtsgeschichte, in der sie die Hauptrolle spielt.",
+        "Zwanzig Minuten Arbeit. Kein Gutschein."
+      ]
+    },
+    {
+      "type": "text",
+      "kicker": "Schritt 1",
+      "h": "Drei echte *Erinnerungen*.",
+      "body": [
+        "Ein lustiger Moment, eine Eigenart, etwas, das nur ihr zwei wisst.",
+        "Ohne Adressen, ohne Gesundheitsdaten. Gefühl reicht."
+      ],
+      "pose": "zeigt",
+      "figSize": 220
+    },
+    {
+      "type": "text",
+      "kicker": "Schritt 2",
+      "h": "Der *Prompt*.",
+      "body": [
+        "„Schreib aus diesen Erinnerungen eine Weihnachtsgeschichte, vier Minuten zum Vorlesen. [Name] ist die Heldin. Warm, mit einem lustigen Moment, ohne Kitsch: [Erinnerungen].“"
+      ]
+    },
+    {
+      "type": "text",
+      "kicker": "Schritt 3",
+      "h": "Mach sie zu *deiner*.",
+      "body": [
+        "„Kürzer.“ „Weniger Schnee, mehr Humor.“ „Benutz ihren Spitznamen.“",
+        "Lies sie laut. Was nicht nach dir klingt, fliegt raus."
+      ]
+    },
+    {
+      "type": "spickzettel",
+      "h": "Der *Geschichten*-Prompt",
+      "spalten": [
+        {
+          "titel": "Rein damit",
+          "punkte": [
+            "Drei Erinnerungen",
+            "Name oder Spitzname",
+            "Länge zum Vorlesen",
+            "„Ohne Kitsch“"
+          ]
+        },
+        {
+          "titel": "Danach",
+          "punkte": [
+            "Laut vorlesen",
+            "Kürzen und anpassen",
+            "Ausdrucken, Schleife drum"
+          ]
+        }
+      ],
+      "fuss": "Private Details bleiben draußen."
+    },
+    {
+      "type": "abschluss",
+      "h": "Kein Gutschein.\nEine Geschichte.",
+      "ergebnis": "Ein Geschenk aus zwanzig Minuten, das garantiert niemand doppelt hat.",
+      "cta": "*Speicher dir das* für das Geschenk, das noch fehlt.",
+      "pose": "daumen-hoch",
+      "figSize": 200
+    }
+  ],
+  "linienStart": {
+    "x": 96,
+    "y": 1010
+  },
+  "linienEnde": {
+    "x1": 200,
+    "x2": 700,
+    "y": 1150
+  }
+}

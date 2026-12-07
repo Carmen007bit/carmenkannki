@@ -1,0 +1,98 @@
+{
+  "serie": "Hype oder Horror? · Das Urteil",
+  "folien": [
+    {
+      "type": "titel",
+      "claim": "Kinderfotos in KI-Bildtools: was du *nicht* hochladen solltest.",
+      "sub": "Gerade jetzt, wo alle Weihnachtsbilder basteln.",
+      "pose": "lupe",
+      "figSize": 240
+    },
+    {
+      "type": "text",
+      "kicker": "Der Trend",
+      "h": "Dein Kind als *Weihnachtself*.",
+      "body": [
+        "Foto hochladen, KI macht ein süßes Bild draus. Verständlich, dass das gerade alle ausprobieren.",
+        "Nur: Das Foto ist dann auf fremden Servern."
+      ],
+      "pose": "haende-ueber-kopf",
+      "figSize": 220
+    },
+    {
+      "type": "text",
+      "kicker": "Nicht hochladen 1",
+      "h": "Gesicht *plus* Name.",
+      "body": [
+        "Ein klares Gesicht zusammen mit Vorname, Schule oder Wohnort: Diese Kombination gibst du nicht aus der Hand."
+      ]
+    },
+    {
+      "type": "text",
+      "kicker": "Nicht hochladen 2",
+      "h": "Bade- und *Schlaf*fotos.",
+      "body": [
+        "Alles, wo dein Kind wenig anhat oder schläft, gehört weder in KI-Tools noch ins Netz."
+      ],
+      "pose": "zeigt",
+      "figSize": 220
+    },
+    {
+      "type": "text",
+      "kicker": "Nicht hochladen 3",
+      "h": "Logos und *Orte*.",
+      "body": [
+        "Kita-Shirt, Vereinstrikot, Straßenschild im Hintergrund. Solche Details verraten mehr, als du denkst."
+      ]
+    },
+    {
+      "type": "text",
+      "kicker": "Die Alternative",
+      "h": "*Beschreiben* statt hochladen.",
+      "body": [
+        "„Ein Mädchen, 6 Jahre, blonde Zöpfe, roter Pulli, als Weihnachtself.“",
+        "Das Bild wird trotzdem schön. Und es ist keins von deinem Kind."
+      ]
+    },
+    {
+      "type": "spickzettel",
+      "h": "Urteil: Eher *Horror*.\nMit einfacher Lösung.",
+      "spalten": [
+        {
+          "titel": "Lass weg",
+          "punkte": [
+            "Gesicht plus Name",
+            "Bade- und Schlaffotos",
+            "Logos, Schilder, Orte"
+          ]
+        },
+        {
+          "titel": "Mach stattdessen",
+          "punkte": [
+            "Kind beschreiben",
+            "Von hinten fotografieren",
+            "Einstellungen zum Training prüfen"
+          ]
+        }
+      ],
+      "skala": 70
+    },
+    {
+      "type": "abschluss",
+      "h": "Schöne Bilder.\nSicheres Kind.",
+      "ergebnis": "Ein Weihnachtsbild ganz ohne echtes Kinderfoto.",
+      "cta": "*Schick das* in deine Eltern-Gruppe, bevor das nächste Elfenbild entsteht.",
+      "pose": "daumen-hoch",
+      "figSize": 200
+    }
+  ],
+  "linienStart": {
+    "x": 96,
+    "y": 1010
+  },
+  "linienEnde": {
+    "x1": 200,
+    "x2": 700,
+    "y": 1150
+  }
+}

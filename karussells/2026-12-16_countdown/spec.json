@@ -1,0 +1,18 @@
+{
+  "serie": "KI-Countdown · ein Prompt pro Tag",
+  "folien": [
+    {
+      "type": "countdown",
+      "zahl": "8",
+      "h": "*Smalltalk* bei der Feier.",
+      "prompt": "Ich gehe zur Weihnachtsfeier von [Firma/Verein] und kenne kaum jemanden. Gib mir 5 Fragen für den Smalltalk, die nicht nach Wetter klingen.",
+      "fuss": "Platzhalter in [Klammern] ersetzen. *Speicher dir das* für später.",
+      "bild": "assets/carmen-comic.png",
+      "bildBreite": 430
+    }
+  ],
+  "linie": [
+    1240,
+    1240
+  ]
+}

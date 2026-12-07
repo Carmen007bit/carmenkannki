@@ -39,10 +39,10 @@ HH = "Hype oder Horror? · Das Urteil"
 CL = "Chaos-Labor · Laborprotokoll"
 OF = "Ohne Filter · Klartext"
 
-# Mo 07.12. – So wird ChatGPT ehrlich
+# Mo 07.12. (von Carmen auf 14.12. verschoben) – So wird deine KI ehrlich
 spec("2026-12-07_chatgpt-ehrlich", GR, [
-    titel("Warum sagt ChatGPT eigentlich immer *Ja*?", "Und wie du eine ehrliche Antwort bekommst.", "denkt"),
-    text("Kennst du das?", "„Super Idee!“ Bei *jeder* Idee.", ["Du fragst, ob dein Angebot gut ist. ChatGPT findet es toll. Deine Kundin nicht.", "KI-Chats neigen dazu, dir zuzustimmen. Nett, aber nutzlos."], "haende-ueber-kopf"),
+    titel("Warum sagt deine KI eigentlich immer *Ja*?", "Und wie du eine ehrliche Antwort bekommst.", "denkt"),
+    text("Kennst du das?", "„Super Idee!“ Bei *jeder* Idee.", ["Du fragst, ob dein Angebot gut ist. Die KI findet es toll. Deine Kundin nicht.", "KI-Chats neigen dazu, dir zuzustimmen. Nett, aber nutzlos."], "haende-ueber-kopf"),
     text("Schritt 1", "Sag es *einmal* für immer.", ["In den Einstellungen gibt es ein Feld für eigene Anweisungen. Dort eintragen:", "„Sei ehrlich und kritisch. Widersprich mir, wenn ich falsch liege. Sag, wenn du etwas nicht weißt.“"]),
     text("Schritt 2", "Erst die *Schwächen*.", ["Im Chat: „Nenn mir drei Schwächen, bevor du etwas Gutes sagst.“", "So muss die KI suchen statt loben."], "zeigt"),
     text("Schritt 3", "Hol dir den *Skeptiker*.", ["„Welche Fragen würde eine skeptische Kundin stellen?“", "Die Antworten zeigen dir, wo dein Text noch wackelt."]),

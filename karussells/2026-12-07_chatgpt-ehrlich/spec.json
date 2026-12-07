@@ -12,7 +12,7 @@
   "folien": [
     {
       "type": "titel",
-      "claim": "Warum sagt ChatGPT eigentlich immer *Ja*?",
+      "claim": "Warum sagt deine KI eigentlich immer *Ja*?",
       "sub": "Und wie du eine ehrliche Antwort bekommst.",
       "pose": "denkt",
       "figSize": 240
@@ -22,7 +22,7 @@
       "kicker": "Kennst du das?",
       "h": "„Super Idee!“ Bei *jeder* Idee.",
       "body": [
-        "Du fragst, ob dein Angebot gut ist. ChatGPT findet es toll. Deine Kundin nicht.",
+        "Du fragst, ob dein Angebot gut ist. Die KI findet es toll. Deine Kundin nicht.",
         "KI-Chats neigen dazu, dir zuzustimmen. Nett, aber nutzlos."
       ],
       "pose": "haende-ueber-kopf",

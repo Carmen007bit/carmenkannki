@@ -1,0 +1,18 @@
+{
+  "serie": "KI-Countdown · ein Prompt pro Tag",
+  "folien": [
+    {
+      "type": "countdown",
+      "zahl": "6",
+      "h": "*Spiele* für die ganze Familie.",
+      "prompt": "Wir sind an Weihnachten [Anzahl] Leute zwischen [Alter] und [Alter] Jahren. Schlag mir 3 Spiele ohne Material vor, bei denen alle mitmachen können.",
+      "fuss": "Platzhalter in [Klammern] ersetzen. *Speicher dir das* für später.",
+      "bild": "assets/carmen-comic.png",
+      "bildBreite": 430
+    }
+  ],
+  "linie": [
+    1240,
+    1240
+  ]
+}

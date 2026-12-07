@@ -1,0 +1,94 @@
+{
+  "serie": "Hype oder Horror? · Das Urteil",
+  "folien": [
+    {
+      "type": "titel",
+      "claim": "Diese Paket-SMS ist *fehlerfrei*. Und trotzdem fake.",
+      "sub": "3 Checks in 10 Sekunden.",
+      "pose": "lupe",
+      "figSize": 240
+    },
+    {
+      "type": "text",
+      "kicker": "Die Gefahr",
+      "h": "Rechtschreibfehler waren *gestern*.",
+      "body": [
+        "Betrüger schreiben ihre SMS heute mit KI: perfektes Deutsch, freundlicher Ton, passende Sendungsnummer.",
+        "Im Dezember wartet jeder auf ein Paket. Genau darauf setzen sie."
+      ],
+      "pose": "haende-ueber-kopf",
+      "figSize": 220
+    },
+    {
+      "type": "text",
+      "kicker": "Check 1",
+      "h": "*Nie* auf den Link.",
+      "body": [
+        "Sendungsnummer selbst in die App oder auf die Seite des Paketdienstes tippen.",
+        "Ist dort nichts offen, ist die SMS fake."
+      ]
+    },
+    {
+      "type": "text",
+      "kicker": "Check 2",
+      "h": "Geld per Link? *Nein*.",
+      "body": [
+        "Zoll, Nachporto, „kleine Gebühr“: Bezahl nie über einen Link aus einer SMS.",
+        "Wenn wirklich etwas offen ist, siehst du es in der offiziellen App."
+      ],
+      "pose": "zeigt",
+      "figSize": 220
+    },
+    {
+      "type": "text",
+      "kicker": "Check 3",
+      "h": "Schau auf den *Absender*.",
+      "body": [
+        "Eine ganz normale Handynummer? Warnsignal.",
+        "Im Zweifel gilt immer Check 1."
+      ]
+    },
+    {
+      "type": "spickzettel",
+      "h": "Urteil: *Horror*.\nAber leicht zu durchschauen.",
+      "spalten": [
+        {
+          "titel": "Warnsignale",
+          "punkte": [
+            "Link in der SMS",
+            "Kleine Gebühr",
+            "Zeitdruck",
+            "Handynummer als Absender"
+          ]
+        },
+        {
+          "titel": "Das tust du",
+          "punkte": [
+            "Nicht klicken",
+            "Selbst in der App prüfen",
+            "SMS löschen",
+            "Bei der Bundesnetzagentur melden"
+          ]
+        }
+      ],
+      "skala": 75
+    },
+    {
+      "type": "abschluss",
+      "h": "Erst prüfen.\nDann freuen.",
+      "ergebnis": "Drei Checks, zehn Sekunden, kein Schaden.",
+      "cta": "*Schick das* an alle, die gerade auf Geschenke warten.",
+      "pose": "daumen-hoch",
+      "figSize": 200
+    }
+  ],
+  "linienStart": {
+    "x": 96,
+    "y": 1010
+  },
+  "linienEnde": {
+    "x1": 200,
+    "x2": 700,
+    "y": 1150
+  }
+}

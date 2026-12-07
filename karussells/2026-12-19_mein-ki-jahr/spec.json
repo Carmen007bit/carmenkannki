@@ -1,0 +1,68 @@
+{
+  "serie": "Chaos-Labor · Laborprotokoll",
+  "folien": [
+    {
+      "type": "titel",
+      "claim": "Mein KI-Jahr: 3 Dinge, die ich *nicht mehr* selbst mache.",
+      "sub": "Und eins, das ich nie abgebe.",
+      "pose": "denkt",
+      "figSize": 240
+    },
+    {
+      "type": "text",
+      "kicker": "Ding 1",
+      "h": "[CARMEN: Aufgabe 1]",
+      "body": [
+        "[CARMEN: Wie hast du das früher gemacht, wie heute, mit welchem Tool?]",
+        "[CARMEN: Was spart es dir, Minuten oder Nerven?]"
+      ]
+    },
+    {
+      "type": "text",
+      "kicker": "Ding 2",
+      "h": "[CARMEN: Aufgabe 2]",
+      "body": [
+        "[CARMEN: früher, heute, Tool]",
+        "[CARMEN: Ersparnis]"
+      ],
+      "pose": "zeigt",
+      "figSize": 220
+    },
+    {
+      "type": "text",
+      "kicker": "Ding 3",
+      "h": "[CARMEN: Aufgabe 3]",
+      "body": [
+        "[CARMEN: früher, heute, Tool]",
+        "[CARMEN: Ersparnis]"
+      ]
+    },
+    {
+      "type": "text",
+      "kicker": "Das gebe ich nie ab",
+      "h": "[CARMEN: was?]",
+      "body": [
+        "[CARMEN: warum?]"
+      ],
+      "pose": "denkt",
+      "figSize": 220
+    },
+    {
+      "type": "abschluss",
+      "h": "Weniger Kleinkram.\nMehr Kopf.",
+      "ergebnis": "[CARMEN: Zahl, z. B. Stunden pro Woche]",
+      "cta": "Was gibst du an die KI ab? *Schreib's in die Kommentare.*",
+      "pose": "daumen-hoch",
+      "figSize": 200
+    }
+  ],
+  "linienStart": {
+    "x": 96,
+    "y": 1010
+  },
+  "linienEnde": {
+    "x1": 200,
+    "x2": 700,
+    "y": 1150
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "serie": "KI-Countdown · ein Prompt pro Tag",
+  "folien": [
+    {
+      "type": "countdown",
+      "zahl": "4",
+      "h": "Der *Karten*-Text in zwei Sätzen.",
+      "prompt": "Schreib mir einen Kartentext für [Person]. Uns verbindet: [Erinnerung]. Zwei Sätze, persönlich, mit einem kleinen Augenzwinkern.",
+      "fuss": "Platzhalter in [Klammern] ersetzen. *Speicher dir das* für später.",
+      "bild": "assets/carmen-comic.png",
+      "bildBreite": 430
+    }
+  ],
+  "linie": [
+    1240,
+    1240
+  ]
+}

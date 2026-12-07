@@ -1,0 +1,101 @@
+{
+  "serie": "Guter Rat ist blond · Klingt blond. Ist klug.",
+  "folien": [
+    {
+      "type": "titel",
+      "claim": "Fotos nach *Inhalt* finden statt scrollen.",
+      "sub": "Dein Handy kann das längst. Du musst nur wissen, wie.",
+      "pose": "lupe",
+      "figSize": 240
+    },
+    {
+      "type": "text",
+      "kicker": "Kennst du das?",
+      "h": "Das *eine* Foto. Irgendwo.",
+      "body": [
+        "Tausende Bilder, und du scrollst seit zehn Minuten nach dem Foto vom Sommerfest.",
+        "Dabei erkennt deine Fotos-App, was auf den Bildern ist."
+      ],
+      "pose": "haende-ueber-kopf",
+      "figSize": 220
+    },
+    {
+      "type": "text",
+      "kicker": "Schritt 1",
+      "h": "Such nach dem, was du *siehst*.",
+      "body": [
+        "Tipp in die Suche der Fotos-App einfach: „Hund“, „Schnee“, „Strand“, „Torte“.",
+        "Das geht auf dem iPhone und in Google Fotos."
+      ]
+    },
+    {
+      "type": "text",
+      "kicker": "Schritt 2",
+      "h": "*Kombinieren*.",
+      "body": [
+        "„Hund Schnee“ oder „Geburtstag 2025“.",
+        "Ort und Jahr grenzen die Suche weiter ein."
+      ],
+      "pose": "zeigt",
+      "figSize": 220
+    },
+    {
+      "type": "text",
+      "kicker": "Schritt 3",
+      "h": "Nach *Text* auf Fotos suchen.",
+      "body": [
+        "Du hast das WLAN-Passwort oder eine Rechnung fotografiert? Such nach einem Wort, das darauf steht.",
+        "Die App liest Text auf Bildern mit."
+      ]
+    },
+    {
+      "type": "text",
+      "kicker": "Schritt 4",
+      "h": "Jetzt ein *Album* anlegen.",
+      "body": [
+        "Bevor an Weihnachten hunderte neue Fotos dazukommen: ein Album „Weihnachten 2026“ anlegen und gleich dort sammeln."
+      ]
+    },
+    {
+      "type": "spickzettel",
+      "h": "Der *Such*-Spickzettel",
+      "spalten": [
+        {
+          "titel": "Such nach",
+          "punkte": [
+            "Dingen: „Torte“",
+            "Orten: „Hamburg“",
+            "Jahren: „2025“",
+            "Text: „WLAN“"
+          ]
+        },
+        {
+          "titel": "Danach",
+          "punkte": [
+            "Album für Weihnachten",
+            "Screenshots aussortieren",
+            "Doppelte löschen"
+          ]
+        }
+      ],
+      "fuss": "Funktionen unterscheiden sich je nach Handy und Version."
+    },
+    {
+      "type": "abschluss",
+      "h": "Nicht scrollen.\nSuchen.",
+      "ergebnis": "Das Foto in zehn Sekunden statt zehn Minuten.",
+      "cta": "*Speicher dir das* und probier es gleich mit deinem ältesten Foto.",
+      "pose": "daumen-hoch",
+      "figSize": 200
+    }
+  ],
+  "linienStart": {
+    "x": 96,
+    "y": 1010
+  },
+  "linienEnde": {
+    "x1": 200,
+    "x2": 700,
+    "y": 1150
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "serie": "KI-Countdown · ein Prompt pro Tag",
+  "folien": [
+    {
+      "type": "countdown",
+      "zahl": "10",
+      "h": "Danke an die *Erzieherin*.",
+      "prompt": "Schreib einen kurzen Dank an die Erzieherin meines Kindes, [Name]. Erwähne diesen Moment: [Moment]. Drei Sätze, herzlich, ohne Kitsch.",
+      "fuss": "Platzhalter in [Klammern] ersetzen. *Speicher dir das* für später.",
+      "bild": "assets/carmen-comic.png",
+      "bildBreite": 430
+    }
+  ],
+  "linie": [
+    1240,
+    1240
+  ]
+}

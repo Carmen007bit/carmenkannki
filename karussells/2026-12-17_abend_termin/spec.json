@@ -1,0 +1,57 @@
+{
+  "serie": "Guter Rat ist blond · Klingt blond. Ist klug.",
+  "folien": [
+    {
+      "type": "titel",
+      "claim": "Aus der Einladung wird in 10 Sekunden ein *Termin*.",
+      "sub": "Weihnachtsfeier, Elternabend, Familienessen.",
+      "pose": "zeigt",
+      "figSize": 240
+    },
+    {
+      "type": "text",
+      "kicker": "So geht's",
+      "h": "Kopier die *Einladung* rein.",
+      "body": [
+        "Mail, WhatsApp-Nachricht oder Foto vom Aushang. Alles rein in den Chat."
+      ]
+    },
+    {
+      "type": "text",
+      "kicker": "Der Prompt",
+      "h": "„Mach daraus einen *Termin*.“",
+      "body": [
+        "„Gib mir Titel, Datum, Uhrzeit, Ort und was ich mitbringen muss. Und schlag mir eine Erinnerung vor.“"
+      ],
+      "pose": "zeigt",
+      "figSize": 220
+    },
+    {
+      "type": "text",
+      "kicker": "Wichtig",
+      "h": "Datum und Uhrzeit *gegenlesen*.",
+      "body": [
+        "Die KI verwechselt gern Wochentage oder rechnet das Jahr falsch. Ein kurzer Blick, dann eintragen."
+      ],
+      "pose": "denkt",
+      "figSize": 220
+    },
+    {
+      "type": "abschluss",
+      "h": "Nichts mehr\nverpassen.",
+      "ergebnis": "Alle Infos auf einen Blick statt in fünf Nachrichten.",
+      "cta": "*Speicher dir das* für die nächste Einladung.",
+      "pose": "daumen-hoch",
+      "figSize": 200
+    }
+  ],
+  "linienStart": {
+    "x": 96,
+    "y": 1010
+  },
+  "linienEnde": {
+    "x1": 200,
+    "x2": 700,
+    "y": 1150
+  }
+}

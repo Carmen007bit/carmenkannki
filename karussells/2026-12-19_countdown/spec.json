@@ -1,0 +1,18 @@
+{
+  "serie": "KI-Countdown · ein Prompt pro Tag",
+  "folien": [
+    {
+      "type": "countdown",
+      "zahl": "5",
+      "h": "Der *Feiertags*-Einkauf.",
+      "prompt": "Wir sind über die Feiertage [Anzahl] Personen und essen [Mahlzeiten]. Mach mir eine Einkaufsliste bis zum 27., sortiert nach Supermarkt-Bereichen.",
+      "fuss": "Platzhalter in [Klammern] ersetzen. *Speicher dir das* für später.",
+      "bild": "assets/carmen-comic.png",
+      "bildBreite": 430
+    }
+  ],
+  "linie": [
+    1240,
+    1240
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "serie": "Ohne Filter · Klartext",
+  "folien": [
+    {
+      "type": "titel",
+      "claim": "Du musst nicht jedes neue *KI-Tool* kennen.",
+      "sub": "Klartext gegen den Tool-Stress.",
+      "pose": "denkt",
+      "figSize": 240
+    },
+    {
+      "type": "text",
+      "kicker": "Das Gefühl",
+      "h": "Jede Woche *100* neue Tools.",
+      "body": [
+        "Und überall heißt es: Wer das nicht nutzt, ist abgehängt.",
+        "Stimmt nicht."
+      ]
+    },
+    {
+      "type": "text",
+      "kicker": "Was wirklich zählt",
+      "h": "*Ein* Tool gut kennen.",
+      "body": [
+        "Wer eine KI richtig gut bedienen kann, schafft mehr als jemand, der zwanzig nur angetestet hat."
+      ],
+      "pose": "zeigt",
+      "figSize": 220
+    },
+    {
+      "type": "text",
+      "kicker": "Und dann",
+      "h": "Neue Tools für *Aufgaben*.",
+      "body": [
+        "Nicht „Was gibt es Neues?“, sondern „Was will ich erledigen?“ Dann suchst du das passende Tool. Nicht umgekehrt."
+      ]
+    },
+    {
+      "type": "abschluss",
+      "h": "Weniger Tools.\nMehr Ergebnis.",
+      "ergebnis": "Ein Tool, das du beherrschst, schlägt zehn, die du nur kennst.",
+      "cta": "Wie viele KI-Tools nutzt du wirklich? *Schreib's in die Kommentare.*",
+      "pose": "daumen-hoch",
+      "figSize": 200
+    }
+  ],
+  "linienStart": {
+    "x": 96,
+    "y": 1010
+  },
+  "linienEnde": {
+    "x1": 200,
+    "x2": 700,
+    "y": 1150
+  },
+  "invers": true
+}
