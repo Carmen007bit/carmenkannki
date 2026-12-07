@@ -39,11 +39,11 @@ def ende(h, ergebnis, cta):
 
 # Do 10.12., 18:30 – Kurz-Karussell Hype oder Horror
 spec("2026-12-10_abend_aktuell", "Hype oder Horror? · Das Urteil", [
-    titel("Weiß ChatGPT, was *heute* passiert ist?", "Nicht immer. Und das ist wichtig.", "lupe"),
+    titel("Weiß deine KI, was *heute* passiert ist?", "Nicht immer. Und das ist wichtig.", "lupe"),
     text("Was dran ist", "Mit *Websuche* schon.", ["Wenn die KI im Netz sucht, kann sie Aktuelles finden. Dann zeigt sie meistens Quellen an."]),
     text("Was nicht dran ist", "Ohne Websuche *rät* sie.", ["Dann antwortet sie aus ihrem Trainingswissen. Das kann Monate alt sein und klingt trotzdem sicher."], "zeigt"),
     text("Was du tust", "Frag nach der *Quelle*.", ["„Woher weißt du das? Gib mir den Link.“ Kein Link, kein Datum? Dann selbst nachschauen."]),
-    ende("Urteil: halb Hype,\nhalb Horror.", "Mit Quelle top, ohne Quelle Vorsicht.", "*Schick das* an die Person, die ChatGPT nach den Nachrichten fragt."),
+    ende("Urteil: halb Hype,\nhalb Horror.", "Mit Quelle top, ohne Quelle Vorsicht.", "*Schick das* an die Person, die ihre KI nach den Nachrichten fragt."),
 ])
 
 # Sa 12.12., 18:30 – Kurz-Karussell Guter Rat

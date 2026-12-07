@@ -3,7 +3,7 @@
   "folien": [
     {
       "type": "titel",
-      "claim": "Weiß ChatGPT, was *heute* passiert ist?",
+      "claim": "Weiß deine KI, was *heute* passiert ist?",
       "sub": "Nicht immer. Und das ist wichtig.",
       "pose": "lupe",
       "figSize": 240
@@ -38,7 +38,7 @@
       "type": "abschluss",
       "h": "Urteil: halb Hype,\nhalb Horror.",
       "ergebnis": "Mit Quelle top, ohne Quelle Vorsicht.",
-      "cta": "*Schick das* an die Person, die ChatGPT nach den Nachrichten fragt.",
+      "cta": "*Schick das* an die Person, die ihre KI nach den Nachrichten fragt.",
       "pose": "daumen-hoch",
       "figSize": 200
     }
