@@ -67,6 +67,12 @@ Nichts wird ohne Carmens Freigabe veröffentlicht.
 - Tagesrhythmus Dezember: 08:00 KI-Countdown (Einzelbild), 12:30 Karussell, 18:30 Video oder Kurz-Karussell. Plan und Skripte: Notion-Seite „Dezember-Plan: Drehs, Skripte, Karussells“.
 - CTA bis auf Weiteres Speichern/Teilen/Kommentieren, kein Comment-to-DM, bis der Lead-Flow steht.
 
+## Reels aus Claude (Stand 09.12.2026)
+- Vorlage: `reels/2026-12-09_vorstellung/` (Szenen-HTML → Playwright-Frames → ffmpeg, 1080 × 1920, 30 fps). Bewegte Bilder über Higgsfield, Kosten vor jeder Generierung nennen.
+- Testwege: (1) Talking Head – Carmen dreht, Claude schneidet mit weißen Untertiteln und Overlays nach den Schnitt-Anweisungen; (5) Carmen dreht nur Hooks, Claude baut den Rest. Dazu gute Karussells als Video recyceln.
+- Rohmaterial: privater Drive-Ordner „carmenkannki Rohmaterial“ (nicht freigegeben). Transkription lokal mit faster-whisper.
+- Freebie „Spickzettel: Dein erstes KI-Video“ in `freebies/ki-video-setup/`; einmaliger Comment-to-DM-Test mit Keyword SETUP, Versand per Hand.
+
 ## Skript-Generator („Schlag mir das nächste Video vor“)
 1. Content-Datenbank lesen; bevorzugt Passung carmenkannki = hoch und Performance-Faktor ≥ 2; „mittel“ nur für Format/Hook-Struktur.
 2. Säulen-Mix prüfen (welche Säule/Funnel-Stufe zuletzt fehlte).
