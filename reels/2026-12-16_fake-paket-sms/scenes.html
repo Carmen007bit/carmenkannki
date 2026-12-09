@@ -1,0 +1,121 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--aub:#1B0F1F;--fl:#2E1A35;--pink:#FF6B8B;--blond:#F6D98A;--creme:#FBF3EA;--flieder:#CDBBD2}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:transparent;font-family:Inter,sans-serif;color:var(--creme)}
+.scene{position:absolute;inset:0;display:none}
+.bg{background:var(--aub)}
+em{font-style:italic;color:var(--pink);font-family:Fraunces,serif}
+.label{position:absolute;left:96px;top:200px;font-size:30px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--blond)}
+.big{font-family:Fraunces,serif;font-weight:600;line-height:1.06;letter-spacing:-.01em}
+.handle{position:absolute;left:96px;bottom:150px;font-size:34px;color:var(--flieder)}
+/* Talking-Head-Overlays */
+.trig{position:absolute;left:0;right:0;top:120px;text-align:center}
+.trig span{display:inline-block;font-family:Fraunces,serif;font-weight:600;font-size:104px;line-height:1;color:var(--creme);background:rgba(27,15,31,.82);padding:26px 44px 32px;border-radius:30px}
+.sub{position:absolute;left:90px;right:90px;bottom:430px;text-align:center;font-weight:600;font-size:60px;line-height:1.2;color:#FFFFFF;text-shadow:0 2px 12px rgba(0,0,0,.6)}
+/* SMS-Grafik */
+.phone{position:absolute;left:150px;right:150px;border-radius:56px;background:#F3EEF2;padding:46px 40px 52px;color:#1B0F1F;box-shadow:0 30px 80px rgba(0,0,0,.45)}
+.from{font-size:30px;color:#6B5B70;text-align:center;margin-bottom:26px;font-weight:500}
+.bubble{background:#E2DAE4;border-radius:34px;padding:30px 34px;font-size:39px;line-height:1.35;position:relative}
+.bubble u{color:#2D63C8;text-decoration:underline}
+.mark{position:absolute;border:7px solid var(--pink);border-radius:24px;opacity:0}
+.leg{position:absolute;left:96px;right:96px;font-size:46px;line-height:1.3;display:flex;gap:26px;align-items:center;opacity:0}
+.leg i{flex:0 0 26px;height:26px;border-radius:13px;background:var(--pink)}
+.step{position:absolute;left:96px;right:96px;display:flex;align-items:flex-start;gap:44px}
+.num{flex:0 0 120px;height:120px;border-radius:60px;border:6px solid var(--pink);display:flex;align-items:center;justify-content:center;font-family:Fraunces,serif;font-size:64px;color:var(--pink)}
+.st{font-size:50px;line-height:1.25;font-weight:500;padding-top:8px}
+.st b{font-weight:700;color:var(--blond)}
+</style></head><body>
+
+<!-- Hook-Overlay über Carmens Aufnahme (transparent) -->
+<div class="scene" id="hook">
+  <div class="trig" id="t1"><span>Echt oder <em>fake?</em></span></div>
+  <div class="trig" id="t2"><span>Das ist <em>vorbei.</em></span></div>
+  <div class="sub" id="u1">Früher hast du Fake-SMS</div>
+  <div class="sub" id="u2">an den Rechtschreibfehlern erkannt.</div>
+  <div class="sub" id="u3">Aber das ist jetzt vorbei.</div>
+</div>
+
+<!-- Reel-Intro -->
+<div class="scene bg" id="intro">
+  <div class="big" id="i1" style="position:absolute;left:96px;right:96px;top:640px;font-size:96px">Ich bin Carmen:<br>blond auf dem Kopf,<br><em>klar im Kopf.</em></div>
+  <div id="i2" style="position:absolute;left:96px;right:96px;top:1080px;font-size:50px;line-height:1.3">Und ich zeig dir KI<br>für Job und Alltag.</div>
+  <div class="handle">@carmenkannki</div>
+</div>
+
+<!-- Gefahr -->
+<div class="scene bg" id="gefahr">
+  <div class="label">Die Gefahr</div>
+  <div class="big" id="g1" style="position:absolute;left:96px;right:96px;top:280px;font-size:92px">Fehlerfrei heißt<br>nicht <em>echt.</em></div>
+  <div class="phone" id="g2" style="top:690px">
+    <div class="from">+49 1•• •••• 2817</div>
+    <div class="bubble">Ihr Paket wartet im Verteilzentrum. Für die Zustellung fällt eine Zollgebühr von 2,99&nbsp;€ an. Jetzt bestätigen: <u>paket-zustellung.example/7Kq</u></div>
+  </div>
+  <div id="g3" style="position:absolute;left:96px;right:96px;top:1390px;font-size:46px;line-height:1.3">Im Dezember wartet jeder auf ein Paket.<br>Und Betrüger schreiben inzwischen <b style="color:var(--blond)">ohne Fehler.</b></div>
+</div>
+
+<!-- Drei Checks -->
+<div class="scene bg" id="checks">
+  <div class="label">Keine Sorge</div>
+  <div class="big" id="c0" style="position:absolute;left:96px;right:96px;top:280px;font-size:104px">Drei Checks <em>reichen.</em></div>
+  <div class="step" id="c1" style="top:640px"><div class="num">1</div><div class="st"><b>Link nie antippen.</b><br>Sendungsnummer selbst beim Paketdienst eingeben.</div></div>
+  <div class="step" id="c2" style="top:960px"><div class="num">2</div><div class="st"><b>Geld vorab per SMS?</b><br>Fake. Paketdienste und Zoll verlangen das nie.</div></div>
+  <div class="step" id="c3" style="top:1280px"><div class="num">3</div><div class="st"><b>Löschen, Nummer sperren,</b><br>an die Bundesnetzagentur melden.</div></div>
+</div>
+
+<!-- Beweis: SMS zerlegen -->
+<div class="scene bg" id="beweis">
+  <div class="label">Der Beweis</div>
+  <div class="big" id="b0" style="position:absolute;left:96px;right:96px;top:280px;font-size:92px">Live <em>zerlegt.</em></div>
+  <div class="phone" id="b1" style="top:560px">
+    <div class="from">+49 1•• •••• 2817</div>
+    <div class="bubble" id="bb">Ihr Paket wartet im Verteilzentrum. Für die Zustellung fällt eine <span id="fee">Zollgebühr von 2,99&nbsp;€</span> an. Jetzt bestätigen: <u id="lnk">paket-zustellung.example/7Kq</u></div>
+  </div>
+  <div class="mark" id="m1"></div>
+  <div class="mark" id="m2"></div>
+  <div class="leg" id="l1" style="top:1110px"><i></i><span><b style="color:var(--blond)">Geld vorab:</b> Fake.</span></div>
+  <div class="leg" id="l2" style="top:1200px"><i></i><span><b style="color:var(--blond)">Link:</b> nie antippen.</span></div>
+  <div class="big" id="b2" style="position:absolute;left:96px;right:96px;top:1390px;font-size:76px">Zwei Warnsignale.<br>Zehn Sekunden. <em>Gelöscht.</em></div>
+</div>
+
+<!-- Abschluss -->
+<div class="scene bg" id="ende">
+  <div class="big" id="e1" style="position:absolute;left:96px;right:96px;top:520px;font-size:100px">Schick das an alle, die gerade auf <em>Geschenke</em> warten.</div>
+  <svg width="1080" height="1920" style="position:absolute;inset:0"><g id="fig" transform="translate(800 1200) scale(1.6)">
+    <path d="M-36 4 C-44 -40 -6 -52 18 -40 C40 -30 44 -6 36 10 M-36 4 C-40 40 -30 70 -22 82 M36 10 C42 40 36 64 30 76" stroke="#F6D98A" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <circle cx="0" cy="0" r="34" stroke="#FBF3EA" stroke-width="4" fill="none"/>
+    <path d="M-14 -2 Q-10 -8 -6 -2 M6 -2 Q10 -8 14 -2 M-10 14 Q0 24 10 14 M0 34 L0 150 M0 150 L-30 230 M0 150 L30 230 M0 70 L-40 120 M0 70 L46 60 L46 26 M40 36 L52 30" stroke="#FBF3EA" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g></svg>
+  <div class="handle">@carmenkannki</div>
+</div>
+
+<script>
+const ease=x=>x<0?0:x>1?1:1-Math.pow(1-x,3);
+function inn(el,t,start,dur=.45,dy=40){const p=ease((t-start)/dur);el.style.opacity=p;el.style.transform=`translateY(${(1-p)*dy}px)`}
+function win(el,t,a,b){el.style.display=(t>=a&&t<b)?'block':'none'}
+function show(id){document.querySelectorAll('.scene').forEach(s=>s.style.display=s.id===id?'block':'none')}
+function box(el,target,pad){const r=target.getBoundingClientRect();el.style.left=(r.left-pad)+'px';el.style.top=(r.top-pad)+'px';el.style.width=(r.width+2*pad)+'px';el.style.height=(r.height+2*pad)+'px'}
+window.render=(scene,t)=>{
+  show(scene);
+  const $=id=>document.getElementById(id);
+  if(scene==='hook'){
+    win($('t1'),t,0,5.0);win($('t2'),t,5.0,99);inn($('t1'),t,0,.3,20);inn($('t2'),t,5.0,.3,20);
+    win($('u1'),t,0,2.3);win($('u2'),t,2.3,4.9);win($('u3'),t,5.0,99);
+  }
+  if(scene==='intro'){inn($('i1'),t,0.05);inn($('i2'),t,0.9)}
+  if(scene==='gefahr'){inn($('g1'),t,0.05);inn($('g2'),t,0.5,.5,80);inn($('g3'),t,1.6)}
+  if(scene==='checks'){inn($('c0'),t,0.05);inn($('c1'),t,0.6);inn($('c2'),t,3.0);inn($('c3'),t,5.4)}
+  if(scene==='beweis'){
+    inn($('b0'),t,0.05);
+    $('b1').style.opacity=1;
+    box($('m1'),$('fee'),10);box($('m2'),$('lnk'),10);
+    const p1=ease((t-0.7)/.3),p2=ease((t-1.7)/.3);
+    $('m1').style.opacity=p1;$('m2').style.opacity=p2;
+    const r1=$('m1').getBoundingClientRect(),r2=$('m2').getBoundingClientRect();
+    $('l1').style.opacity=p1;$('l2').style.opacity=p2;
+    inn($('b2'),t,2.6);
+  }
+  if(scene==='ende'){inn($('e1'),t,0.05);const p=ease((t-0.4)/.5);$('fig').setAttribute('transform',`translate(800 ${1200+(1-p)*120}) scale(1.6)`);$('fig').style.opacity=p}
+};
+</script></body></html>
