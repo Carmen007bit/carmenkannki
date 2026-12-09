@@ -1,0 +1,114 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><title>Spickzettel: Dein erstes KI-Video</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+@page{size:A4;margin:0}
+:root{--aub:#1B0F1F;--fl:#2E1A35;--pink:#FF6B8B;--blond:#F6D98A;--creme:#FBF3EA;--flieder:#CDBBD2}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Inter,sans-serif;color:var(--creme);background:var(--aub);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{width:210mm;height:297mm;padding:16mm 16mm 12mm;position:relative;background:var(--aub);overflow:hidden;page-break-after:always}
+.page:last-child{page-break-after:auto}
+em{font-style:italic;color:var(--pink);font-family:Fraunces,serif}
+.label{font-size:8.5pt;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--blond)}
+h1{font-family:Fraunces,serif;font-weight:600;font-size:34pt;line-height:1.05;margin:3mm 0 4mm}
+h2{font-family:Fraunces,serif;font-weight:600;font-size:16pt;line-height:1.15;margin:0 0 3.5mm}
+.lead{font-size:10.5pt;line-height:1.5;color:var(--flieder);max-width:150mm}
+.line{display:block;margin:5mm 0 6mm}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:3.5mm}
+.card{background:var(--fl);border-radius:3mm;padding:4mm 4.5mm}
+.card b{display:block;font-size:10.5pt;color:var(--blond);margin-bottom:1.2mm}
+.card span{font-size:9pt;line-height:1.45;color:var(--creme)}
+.steps{margin-top:7mm}
+.step{display:flex;gap:4.5mm;align-items:flex-start;margin-bottom:4mm}
+.num{flex:0 0 9mm;height:9mm;border-radius:50%;border:1.6pt solid var(--pink);color:var(--pink);font-family:Fraunces,serif;font-size:13pt;display:flex;align-items:center;justify-content:center}
+.step div:last-child{font-size:9.8pt;line-height:1.45;padding-top:1mm}
+.step strong{color:var(--creme);font-weight:700}
+.muted{color:var(--flieder)}
+.proof{position:absolute;left:16mm;right:16mm;bottom:20mm;display:flex;gap:4mm}
+.proof>div{flex:1;border-top:1.2pt solid var(--blond);padding-top:2.5mm}
+.proof .n{font-family:Fraunces,serif;font-size:20pt;color:var(--pink);line-height:1}
+.proof .t{font-size:8pt;color:var(--flieder);margin-top:1mm}
+.foot{position:absolute;left:16mm;right:16mm;bottom:9mm;display:flex;justify-content:space-between;font-size:8pt;color:var(--flieder)}
+.prompt{background:var(--creme);color:var(--aub);border-radius:3mm;padding:4mm 5mm;margin-bottom:4mm;position:relative}
+.prompt .tag{font-size:7.5pt;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#B03A5B;margin-bottom:1.5mm}
+.prompt p{font-size:9.6pt;line-height:1.5}
+.prompt i{font-style:normal;background:#F9DCE3;padding:0 1mm;border-radius:1mm}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:6mm;margin-top:6mm}
+ul{list-style:none}
+li{font-size:9.3pt;line-height:1.45;margin-bottom:2.6mm;padding-left:6mm;position:relative}
+.tips li:before{content:"";position:absolute;left:0;top:1.6mm;width:2.4mm;height:2.4mm;border-radius:50%;background:var(--pink)}
+.check li:before{content:"";position:absolute;left:0;top:.9mm;width:3.2mm;height:3.2mm;border:1.2pt solid var(--blond);border-radius:.8mm}
+</style></head><body>
+
+<section class="page">
+  <div class="label">Spickzettel · Carmen kann KI</div>
+  <h1>Dein <em>erstes</em> KI-Video.</h1>
+  <p class="lead">Das Setup hinter meinem 20-Sekunden-Reel, in der Version für Anfänger. Ohne Technik, ohne Studio, ohne Team. Du brauchst vier Dinge und fünf Schritte.</p>
+  <svg class="line" width="100%" height="14" viewBox="0 0 600 14" preserveAspectRatio="none"><path d="M0 9 C 160 2, 300 14, 600 5" stroke="#F6D98A" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg>
+
+  <h2>Was du brauchst</h2>
+  <div class="grid">
+    <div class="card"><b>1 · Einen KI-Chat</b><span>Für Idee, Skript und Prompts. Nimm den, den du schon nutzt.</span></div>
+    <div class="card"><b>2 · Ein Startbild</b><span>Foto, Grafik oder KI-Bild im Hochformat. Daraus wird der bewegte Clip.</span></div>
+    <div class="card"><b>3 · Ein KI-Video-Tool</b><span>Macht aus Bild und Beschreibung einen kurzen Clip, z.&nbsp;B. Higgsfield. Läuft über Credits.</span></div>
+    <div class="card"><b>4 · Eine Schnitt-App</b><span>Fügt Clips, Text und Musik zusammen, z.&nbsp;B. CapCut.</span></div>
+  </div>
+
+  <div class="steps">
+    <h2>In fünf Schritten zum Reel</h2>
+    <div class="step"><div class="num">1</div><div><strong>Idee reinsprechen.</strong> Erzähl dem KI-Chat, worum es geht, für wen und wie lang. Ganz normal, wie einer Freundin. <span class="muted">→ Prompt 1</span></div></div>
+    <div class="step"><div class="num">2</div><div><strong>Skript in Szenen.</strong> Lass dir 4 bis 5 Szenen mit Dauer und Text-Einblendung geben. Maximal 20 Sekunden.</div></div>
+    <div class="step"><div class="num">3</div><div><strong>Bilder bewegen.</strong> Nur die Szenen, die leben sollen, werden Clips. 5 Sekunden pro Clip reichen. <span class="muted">→ Prompt 2</span></div></div>
+    <div class="step"><div class="num">4</div><div><strong>Zusammensetzen.</strong> In der Schnitt-App: Clips und Text-Tafeln in deinen Farben aneinanderreihen.</div></div>
+    <div class="step"><div class="num">5</div><div><strong>Fertig machen.</strong> Musik in der Instagram- oder TikTok-App wählen, KI-Kennzeichnung einschalten, posten.</div></div>
+  </div>
+
+  <div class="proof">
+    <div><div class="n">20 Sek.</div><div class="t">Länge meines Reels</div></div>
+    <div><div class="n">21 Min.</div><div class="t">vom ersten Satz bis zur Datei</div></div>
+    <div><div class="n">2 Clips</div><div class="t">à 5 Sek. für die bewegten Bilder</div></div>
+  </div>
+  <div class="foot"><span>@carmenkannki</span><span>Seite 1 von 2</span></div>
+</section>
+
+<section class="page">
+  <div class="label">Zum Kopieren</div>
+  <h1 style="font-size:28pt">Die drei <em>Prompts.</em></h1>
+  <p class="lead" style="margin-bottom:6mm">Einfach kopieren, die markierten Stellen ersetzen, abschicken.</p>
+
+  <div class="prompt"><div class="tag">Prompt 1 · Idee zum Skript</div>
+  <p>Ich will ein Reel über <i>[dein Thema]</i> für <i>[wen genau]</i> machen, maximal 20 Sekunden. Schreib mir einen Hook mit höchstens 10 Wörtern, dann 4 Szenen mit Dauer in Sekunden und dem Text, der eingeblendet wird, und eine Schlusszeile. Kurze Sätze, keine Fachbegriffe. Es muss auch ohne Ton funktionieren.</p></div>
+
+  <div class="prompt"><div class="tag">Prompt 2 · Szene zum Video-Prompt</div>
+  <p>Schreib mir für Szene <i>[Nummer]</i> einen englischen Prompt für ein KI-Video-Tool. Hochformat 9:16, 5 Sekunden. Beschreib Kamerabewegung, Licht, Farben und Stimmung in 3 bis 4 Sätzen. Am Ende: keine Logos, kein lesbarer Text, keine Markennamen.</p></div>
+
+  <div class="prompt"><div class="tag">Prompt 3 · Check vor dem Dreh</div>
+  <p>Prüf mein Skript wie eine strenge Social-Media-Redakteurin: Würdest du nach 2 Sekunden weiterwischen? Versteht man es ohne Ton? Gib mir 3 stärkere Hooks und sag mir, welche Szene ich streichen kann.</p></div>
+
+  <div class="two">
+    <div><h2>So sparst du Credits</h2><ul class="tips">
+      <li>Erst das Startbild perfekt machen, dann bewegen. Jeder Video-Versuch kostet.</li>
+      <li>Kurze Clips reichen. Das Tempo kommt aus dem Schnitt, nicht aus der Länge.</li>
+      <li>Schrift nie von der KI ins Video malen lassen. Text setzt du in der Schnitt-App drüber.</li>
+      <li>Nicht jede Szene muss sich bewegen. Text-Tafeln sind kostenlos.</li>
+    </ul></div>
+    <div><h2>Check vor dem Posten</h2><ul class="check">
+      <li>Hook in den ersten 2 Sekunden</li>
+      <li>Verständlich ohne Ton</li>
+      <li>Kein Text am unteren Rand (da liegen Buttons und Caption)</li>
+      <li>KI-Kennzeichnung eingeschaltet</li>
+      <li>Musik in der App ausgewählt</li>
+    </ul></div>
+  </div>
+
+  <svg width="90" height="150" viewBox="-60 -50 120 290" style="position:absolute;right:18mm;bottom:20mm">
+    <path d="M-36 4 C-44 -40 -6 -52 18 -40 C40 -30 44 -6 36 10 M-36 4 C-40 40 -30 70 -22 82 M36 10 C42 40 36 64 30 76" stroke="#F6D98A" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <circle cx="0" cy="0" r="34" stroke="#FBF3EA" stroke-width="4" fill="none"/>
+    <path d="M-14 -2 Q-10 -8 -6 -2 M6 -2 Q10 -8 14 -2 M-10 14 Q0 24 10 14 M0 34 L0 150 M0 150 L-30 230 M0 150 L30 230 M0 70 L-40 120 M0 70 L46 60 L46 26 M40 36 L52 30" stroke="#FBF3EA" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>
+  <div style="position:absolute;left:16mm;bottom:22mm;max-width:120mm">
+    <div style="font-family:Fraunces,serif;font-size:20pt">Carmen kann <em>KI.</em></div>
+    <div style="font-size:9.5pt;color:var(--flieder);margin-top:1.5mm">Dein erstes Video ist fertig? Schick es mir, ich will es sehen.</div>
+  </div>
+  <div class="foot"><span>@carmenkannki</span><span>Seite 2 von 2</span></div>
+</section>
+</body></html>
