@@ -7,16 +7,16 @@
 | 0–3,5 s | Clip A (Comic-Carmen winkt, Higgsfield Seedance 2.0 Fast aus `start_comic.png`) + Hook |
 | 3,5–9 s | Setup: drei Schritte |
 | 9–13,5 s | Clip B (Schreibtisch-B-Roll, Seedance 2.0 Fast) + Textzeile |
-| 13,5–17,5 s | Beweis: 20 Sek. / 21 Min. / 25 Credits |
-| 17,5–20 s | Ende |
+| 13,5–17 s | Beweis: 20 Sek. / 21 Min. / 25 Credits |
+| 17–20 s | Ende: „Mein Setup als Spickzettel: Kommentier SETUP.“ |
 
 Bauen (im Ordner mit `clips/clipA.mp4`, `clips/clipB.mp4`):
 
     node frames.js scenes.html f_hook hook 3.5 1
     node frames.js scenes.html f_setup setup 5.5 0
     node frames.js scenes.html f_broll broll 4.5 1
-    node frames.js scenes.html f_proof proof 4 0 <MIN> <CREDITS>
-    node frames.js scenes.html f_ende ende 2.5 0
+    node frames.js scenes.html f_proof proof 3.5 0 <MIN> <CREDITS>
+    node frames.js scenes.html f_ende ende 3 0
     ./assemble.sh
     # danach seg/1–5 per ffmpeg concat zusammenfügen
 
